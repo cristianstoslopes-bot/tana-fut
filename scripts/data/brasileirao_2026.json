@@ -1,21 +1,42 @@
 {
- "fonte": "Lista de jogadores da Série A e Série B enviada pelo dono do site (vídeo, dez/2026). Apenas nomes, clubes, nacionalidade e posição; notas não foram copiadas.",
+ "fonte": "Lista de jogadores da Série A e Série B enviada pelo dono do site (vídeo, 16/dez/2026). Apenas nomes, clubes, nacionalidade e posição; notas e fotos não foram copiadas.",
  "jogadores": [
   {
-   "name": "Arthur Dias",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q132471036",
-   "country": "Brasil",
+   "name": "José Manuel López",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q104903216",
+   "country": "Argentina",
    "pos": [
-    "DEF"
+    "ATA"
    ]
   },
   {
-   "name": "Gastón Benavídez",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q105487213",
+   "name": "Pedro",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q115805053",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Giorgian de Arrascaeta",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q13578003",
+   "country": "Uruguai",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Thiago Silva",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q210453",
    "country": "Brasil",
    "pos": [
     "DEF",
@@ -23,10 +44,21 @@
    ]
   },
   {
-   "name": "João Cruz",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q127417126",
+   "name": "Samuel Lino",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q67222776",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Lucas Paquetá",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q30089624",
    "country": "Brasil",
    "pos": [
     "MEI",
@@ -34,70 +66,52 @@
    ]
   },
   {
-   "name": "Juan Felipe Aguirre",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q51060159",
-   "country": "Colômbia",
+   "name": "Léo Pereira",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q18199184",
+   "country": "Brasil",
    "pos": [
     "DEF"
    ]
   },
   {
-   "name": "Junior",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q18199192",
+   "name": "Gustavo Gómez",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q1033783",
+   "country": "Paraguai",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Jorginho",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q3810078",
+   "country": "Itália",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Andreas Pereira",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q17619350",
    "country": "Brasil",
    "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Kerwin Vargas",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q109349059",
-   "country": "Colômbia",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Kevin Viveros",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q44398304",
-   "country": "Colômbia",
-   "pos": [
+    "MEI",
     "ATA"
    ]
   },
   {
-   "name": "Leozinho",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Lucas Esquivel",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q101084011",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Luiz Gustavo",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q329451",
+   "name": "Danilo",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "br-botafogo-danilo",
    "country": "Brasil",
    "pos": [
     "MEI",
@@ -105,66 +119,36 @@
    ]
   },
   {
-   "name": "Mycael",
-   "club": "Athletico-PR",
-   "clubId": "Q506832",
-   "qid": "Q116780485",
+   "name": "Léo Ortiz",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q55816003",
    "country": "Brasil",
    "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Alan Franco",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q56164119",
-   "country": "Equador",
-   "pos": [
+    "DEF",
     "MEI"
    ]
   },
   {
-   "name": "Alexsander",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q115804294",
+   "name": "Neymar",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q142794",
    "country": "Brasil",
    "pos": [
     "MEI",
-    "DEF"
+    "ATA"
    ]
   },
   {
-   "name": "Bernard",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q137242",
-   "country": "Brasil",
+   "name": "Jhon Arias",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q65378670",
+   "country": "Colômbia",
    "pos": [
     "ATA",
     "MEI"
-   ]
-  },
-  {
-   "name": "Dudu",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q1341709",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Everson",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q8078540",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
    ]
   },
   {
@@ -179,40 +163,113 @@
    ]
   },
   {
-   "name": "Gabriel Delfim",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q131390321",
+   "name": "Fábio",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "br-fluminense-fabio",
    "country": "Brasil",
    "pos": [
     "GOL"
    ]
   },
   {
-   "name": "Lyanco",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q21066551",
+   "name": "Hugo Souza",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q64577950",
    "country": "Brasil",
    "pos": [
-    "DEF"
+    "GOL"
    ]
   },
   {
-   "name": "Mateo Cassierra",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q20016383",
+   "name": "Matheus Pereira",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q15831118",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Kaio Jorge",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q56876908",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Jorge Carrascal",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q19362872",
+   "country": "Colômbia",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Joaquín Piquerez",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q35066458",
+   "country": "Uruguai",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Gabriel Barbosa",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q13646572",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Vitor Roque",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q111016177",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Weverton",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q8040741",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Kevin Viveros",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q44398304",
    "country": "Colômbia",
    "pos": [
     "ATA"
    ]
   },
   {
-   "name": "Maycon",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q22958501",
+   "name": "Gerson",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q18617137",
    "country": "Brasil",
    "pos": [
     "MEI",
@@ -220,20 +277,32 @@
    ]
   },
   {
-   "name": "Natanael",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "country": "Brasil",
+   "name": "Andrés Gómez",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q116215934",
+   "country": "Colômbia",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Guillermo Varela",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q13422031",
+   "country": "Uruguai",
    "pos": [
     "DEF",
     "MEI"
    ]
   },
   {
-   "name": "Reinier",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q64606160",
+   "name": "Breno Bidon",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q124357073",
    "country": "Brasil",
    "pos": [
     "MEI",
@@ -241,209 +310,158 @@
    ]
   },
   {
-   "name": "Renan Lodi",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q55055451",
+   "name": "Martinelli",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "br-fluminense-martinelli",
    "country": "Brasil",
    "pos": [
-    "MEI"
+    "MEI",
+    "DEF"
    ]
   },
   {
-   "name": "Ruan",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
+   "name": "Robert Renan",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q112914550",
    "country": "Brasil",
    "pos": [
     "DEF"
    ]
   },
   {
-   "name": "Thiago Borbas",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q99673891",
-   "country": "Uruguai",
+   "name": "Erick Pulgar",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q16911636",
+   "country": "Chile",
    "pos": [
-    "ATA"
+    "MEI",
+    "DEF"
    ]
   },
   {
-   "name": "Tomás Cuello",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q29477702",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Victor Hugo",
-   "club": "Atlético-MG",
-   "clubId": "Q270995",
-   "qid": "Q136412475",
+   "name": "Thiago Mendes",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q18277749",
    "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Mauricio",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q65718498",
+   "country": "Paraguai",
    "pos": [
     "MEI",
     "ATA"
    ]
   },
   {
-   "name": "Ademir",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "qid": "Q20916829",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Alejo Veliz",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "qid": "Q112877211",
+   "name": "Agustín Rossi",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q20736318",
    "country": "Argentina",
    "pos": [
-    "ATA"
+    "GOL"
    ]
   },
   {
-   "name": "Dell",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "qid": "Q133862843",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Duarte",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Erick Pulga",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "qid": "Q117194591",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Guido Herrera",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "qid": "Q5888110",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Jean Lucas",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "qid": "Q52427585",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Kanu",
-   "club": "Bahia",
-   "clubId": "Q198032",
+   "name": "Fabrício Bruno",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q28531145",
    "country": "Brasil",
    "pos": [
     "DEF"
    ]
   },
   {
-   "name": "Léo Vieira",
-   "club": "Bahia",
-   "clubId": "Q198032",
+   "name": "Carlos Miguel",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q115518500",
    "country": "Brasil",
    "pos": [
     "GOL"
    ]
   },
   {
-   "name": "Nicolás Acevedo",
+   "name": "Luciano Juba",
    "club": "Bahia",
    "clubId": "Q198032",
-   "qid": "Q59359855",
-   "country": "Uruguai",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Rodrigo Nestor",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "qid": "Q64746890",
    "country": "Brasil",
    "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Ronaldo",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "qid": "Q21707180",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Willian José",
-   "club": "Bahia",
-   "clubId": "Q198032",
-   "qid": "Q2469796",
-   "country": "Brasil",
-   "pos": [
+    "DEF",
+    "MEI",
     "ATA"
    ]
   },
   {
-   "name": "Alex Telles",
-   "club": "Botafogo",
-   "clubId": "Q80958",
-   "qid": "Q15214940",
+   "name": "Gabriel Bontempo",
+   "club": "Santos",
+   "clubId": "Q80955",
    "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Rodrigo Garro",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q61609728",
+   "country": "Argentina",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Agustín Giay",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "br-palmeiras-agustin-giay",
+   "country": "Argentina",
    "pos": [
     "DEF",
     "MEI"
    ]
   },
   {
-   "name": "Arthur Cabral",
-   "club": "Botafogo",
-   "clubId": "Q80958",
+   "name": "Alan Lescano",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q120367509",
+   "country": "Argentina",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Carlos Vinícius",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q35694605",
    "country": "Brasil",
    "pos": [
     "ATA"
    ]
   },
   {
-   "name": "Danilo",
-   "club": "Botafogo",
-   "clubId": "Q80958",
+   "name": "Marlon Freitas",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q120015668",
    "country": "Brasil",
    "pos": [
     "MEI",
@@ -451,113 +469,56 @@
    ]
   },
   {
-   "name": "Gabriel Batista",
-   "club": "Botafogo",
-   "clubId": "Q80958",
-   "qid": "Q47495833",
-   "country": "Brasil",
+   "name": "Luciano Acosta",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q15696665",
+   "country": "Argentina",
    "pos": [
-    "MEI"
+    "MEI",
+    "ATA"
    ]
   },
   {
-   "name": "Hakim Ziyech",
-   "club": "Botafogo",
-   "clubId": "Q80958",
-   "qid": "Q327456",
-   "country": "Marrocos",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Jeffinho",
-   "club": "Botafogo",
-   "clubId": "Q80958",
-   "qid": "Q112819181",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Matheus Martins",
-   "club": "Botafogo",
-   "clubId": "Q80958",
-   "qid": "Q105977735",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Nahuel Ferraresi",
-   "club": "Botafogo",
-   "clubId": "Q80958",
-   "qid": "Q30301948",
-   "country": "Venezuela",
+   "name": "Alexander Barboza",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "br-palmeiras-alexander-barboza",
+   "country": "Uruguai",
    "pos": [
     "DEF"
    ]
   },
   {
-   "name": "Tiquinho Soares",
-   "club": "Botafogo",
-   "clubId": "Q80958",
-   "qid": "Q19985279",
+   "name": "Yuri Alberto",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q43252427",
    "country": "Brasil",
    "pos": [
     "ATA"
    ]
   },
   {
-   "name": "Álvaro Montoro",
-   "club": "Botafogo",
-   "clubId": "Q80958",
-   "qid": "Q117451132",
-   "country": "Argentina",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Agustín Sant'Anna",
-   "club": "Bragantino",
-   "clubId": "Q541744",
-   "qid": "Q21515175",
+   "name": "Cuiabano",
+   "club": "Vasco",
+   "clubId": "Q5014111",
    "country": "Brasil",
    "pos": [
     "DEF",
-    "MEI"
+    "MEI",
+    "ATA"
    ]
   },
   {
-   "name": "Alix",
-   "club": "Bragantino",
-   "clubId": "Q541744",
-   "country": "Brasil",
+   "name": "Santiago Sosa",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q56378908",
+   "country": "Argentina",
    "pos": [
+    "MEI",
     "DEF"
-   ]
-  },
-  {
-   "name": "Barbosa",
-   "club": "Bragantino",
-   "clubId": "Q541744",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Cleiton",
-   "club": "Bragantino",
-   "clubId": "Q541744",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
    ]
   },
   {
@@ -571,142 +532,14 @@
    ]
   },
   {
-   "name": "Isidro Pitta",
-   "club": "Bragantino",
-   "clubId": "Q541744",
-   "qid": "Q99096411",
-   "country": "Paraguai",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Juninho Capixaba",
-   "club": "Bragantino",
-   "clubId": "Q541744",
-   "qid": "Q47011424",
+   "name": "Rodinei",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q20048828",
    "country": "Brasil",
    "pos": [
+    "DEF",
     "MEI"
-   ]
-  },
-  {
-   "name": "Tiago Volpi",
-   "club": "Bragantino",
-   "clubId": "Q541744",
-   "qid": "Q7800068",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Wallace Yan",
-   "club": "Bragantino",
-   "clubId": "Q541744",
-   "qid": "Q130635636",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Anderson",
-   "club": "Chapecoense",
-   "clubId": "Q2536715",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Doma",
-   "club": "Chapecoense",
-   "clubId": "Q2536715",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Marcinho",
-   "club": "Chapecoense",
-   "clubId": "Q2536715",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Yannick Bolasie",
-   "club": "Chapecoense",
-   "clubId": "Q2536715",
-   "qid": "Q4022527",
-   "country": "Congo",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "André Carrillo",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q1155889",
-   "country": "Peru",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "André Ramalho",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q522418",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Breno Bidon",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q124357073",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Dieguinho",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q135439519",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Gabriel Paulista",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q14602686",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Gui Negão",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q134884860",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
    ]
   },
   {
@@ -720,60 +553,93 @@
    ]
   },
   {
-   "name": "Hugo Souza",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q64577950",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "João Pedro Tchoca",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Kaio César",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q116783462",
-   "country": "Brasil",
+   "name": "Gonzalo Plata",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q60842120",
+   "country": "Equador",
    "pos": [
     "ATA",
     "MEI"
    ]
   },
   {
-   "name": "Kayke Ferrari",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q126936258",
+   "name": "Léo Jardim",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q21020124",
    "country": "Brasil",
    "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Pedro Morisco",
+   "club": "Coritiba",
+   "clubId": "Q478317",
+   "qid": "Q123598489",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Everson",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q8078540",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Renan Lodi",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q55055451",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
     "MEI"
    ]
   },
   {
-   "name": "Matheus Bidu",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q97355375",
+   "name": "Danilo",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q437329",
    "country": "Brasil",
    "pos": [
-    "MEI"
+    "DEF"
    ]
   },
   {
-   "name": "Matheuzinho",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q59656516",
+   "name": "John Kennedy",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q105393903",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Jefferson Savarino",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q20735677",
+   "country": "Venezuela",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Juninho Capixaba",
+   "club": "Bragantino",
+   "clubId": "Q541744",
+   "qid": "Q47011424",
    "country": "Brasil",
    "pos": [
     "DEF",
@@ -792,144 +658,335 @@
    ]
   },
   {
-   "name": "Raniele",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q106714098",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "DEF"
-   ]
-  },
-  {
-   "name": "Rodrigo Garro",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q61609728",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Yuri Alberto",
-   "club": "Corinthians",
-   "clubId": "Q35933",
-   "qid": "Q43252427",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Jacy",
-   "club": "Coritiba",
-   "clubId": "Q478317",
-   "qid": "Q85770498",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Josué",
-   "club": "Coritiba",
-   "clubId": "Q478317",
-   "qid": "Q123399120",
-   "country": "Portugal",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Lopes",
-   "club": "Coritiba",
-   "clubId": "Q478317",
-   "qid": "Q101230488",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Pedro Morisco",
-   "club": "Coritiba",
-   "clubId": "Q478317",
-   "qid": "Q123598489",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Pedro Rangel",
-   "club": "Coritiba",
-   "clubId": "Q478317",
-   "qid": "Q117210030",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Rocha",
-   "club": "Coritiba",
-   "clubId": "Q478317",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Rodrigo Moledo",
-   "club": "Coritiba",
-   "clubId": "Q478317",
-   "qid": "Q2073247",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Bruno Rodrigues",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Cássio",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q920039",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Fabrício Bruno",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q28531145",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Fagner",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q932827",
+   "name": "Alex Telles",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "Q15214940",
    "country": "Brasil",
    "pos": [
     "DEF",
     "MEI"
+   ]
+  },
+  {
+   "name": "Alan Patrick",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "qid": "br-internacional-patrick",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Alex Sandro",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q551192",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Jonathan Jesus",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q126698041",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Keny Arroyo",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q123488359",
+   "country": "Equador",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Matheuzinho",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q59656516",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Otávio",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q16849440",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Agustín Canobbio",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "country": "Uruguai",
+   "pos": [
+    "ATA",
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Lucas Romero",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q3538173",
+   "country": "Argentina",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Marcos Antônio",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q98098885",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Gabriel Brazão",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q58447210",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Paulo Henrique",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Lucas Arcanjo",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "Q123353427",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Guillermo Maripán",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "country": "Chile",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Bruno Henrique",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q19956526",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Lucas Ramon",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q97169033",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Emanuel Brítez",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "Q52418817",
+   "country": "Argentina",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Álvaro Montoro",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "Q117451132",
+   "country": "Argentina",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Arthur Melo",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q39667548",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Philippe Coutinho",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q311872",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Kaio César",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q116783462",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Vitinho",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Emerson Royal",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q30123152",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Murilo",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "br-palmeiras-murilo",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Alexandro Bernabei",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "country": "Argentina",
+   "pos": [
+    "DEF",
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Matheus Bidu",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q97355375",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Guilherme Arana",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q19559974",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Arthur Dias",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q132471036",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Hércules",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q111948991",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Ramón Sosa",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q110160871",
+   "country": "Paraguai",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Victor Hugo",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q136412475",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
    ]
   },
   {
@@ -944,121 +1001,83 @@
    ]
   },
   {
-   "name": "Gerson",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q18617137",
+   "name": "Facundo Colidio",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q42126337",
+   "country": "Argentina",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Natanael",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "br-atletico-mg-natanael",
    "country": "Brasil",
    "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Hulk",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q62786",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Reinaldo",
+   "club": "Mirassol",
+   "clubId": "Q2622870",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
     "MEI",
     "ATA"
    ]
   },
   {
-   "name": "Jonathan Jesus",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q126698041",
+   "name": "Rafael",
+   "club": "São Paulo",
+   "clubId": "Q38568",
    "country": "Brasil",
    "pos": [
-    "DEF"
+    "GOL"
    ]
   },
   {
-   "name": "Kaio Jorge",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q56876908",
-   "country": "Brasil",
+   "name": "Tomás Cuello",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q29477702",
+   "country": "Argentina",
    "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Keny Arroyo",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q123488359",
-   "country": "Equador",
-   "pos": [
+    "ATA",
     "MEI"
    ]
   },
   {
-   "name": "Lucas Romero",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q3538173",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Lucas Villalba",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q5981950",
-   "country": "Argentina",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Luis Sinisterra",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q26838145",
+   "name": "Johan Carbonero",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "qid": "Q59644108",
    "country": "Colômbia",
    "pos": [
+    "ATA",
     "MEI"
    ]
   },
   {
-   "name": "Léo Aragão",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q131763823",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Matheus Henrique",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q56633268",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Otávio",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q16849440",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Pereira",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q15831118",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Wesley",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
-   "qid": "Q20716703",
+   "name": "Everton",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q488139",
    "country": "Brasil",
    "pos": [
     "ATA",
@@ -1066,12 +1085,441 @@
    ]
   },
   {
-   "name": "William",
-   "club": "Cruzeiro",
-   "clubId": "Q188277",
+   "name": "José Luis Rodríguez",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "country": "Uruguai",
+   "pos": [
+    "DEF",
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Ronaldo",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q21707180",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Jonathan Calleri",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q16298050",
+   "country": "Argentina",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Everton Ribeiro",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q4025436",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Agustín Sant'Anna",
+   "club": "Bragantino",
+   "clubId": "Q541744",
+   "qid": "Q21515175",
+   "country": "Uruguai",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Gilberto Junior",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q18199192",
    "country": "Brasil",
    "pos": [
     "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Nicolás de la Cruz",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q20994037",
+   "country": "Uruguai",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Lucas Moura",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q312886",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Vitão",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "br-flamengo-vitao",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Jean Lucas",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q52427585",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Francis Amuzu",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q46696898",
+   "country": "Gana",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Erick",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "Q56070722",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Ayrton Lucas",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q23638974",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Luciano",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q98940104",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Arthur Cabral",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "br-botafogo-arthur-cabral",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Mateo Cassierra",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q20016383",
+   "country": "Colômbia",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Bruno Gomes",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "qid": "br-internacional-gomes",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Renê",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "br-vitoria-rene",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Lyanco",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q21066551",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Lucas Evangelista",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q14755607",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Reinier",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q64606160",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Gabriel Paulista",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q14602686",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Evertton Araújo",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q126365061",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Nicolás Acevedo",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q59359855",
+   "country": "Uruguai",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Lucas Barbosa",
+   "club": "Bragantino",
+   "clubId": "Q541744",
+   "qid": "br-bragantino-barbosa",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Lucas Esquivel",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q101084011",
+   "country": "Argentina",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Alejo Veliz",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q112877211",
+   "country": "Argentina",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Luiz Araújo",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q25175962",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Erick Noriega",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "country": "Peru",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Kevin Serna",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q122723624",
+   "country": "Colômbia",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Lucas Veríssimo",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q22703917",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Marlon",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q17318574",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "William",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "br-cruzeiro-william",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Josué",
+   "club": "Coritiba",
+   "clubId": "Q478317",
+   "qid": "Q123399120",
+   "country": "Portugal",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Walter",
+   "club": "Mirassol",
+   "clubId": "Q2622870",
+   "qid": "Q545249",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Vitinho",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "qid": "Q55363868",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Felipe Anderson",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q794628",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Hakim Ziyech",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "Q327456",
+   "country": "Marrocos",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Gabriel Delfim",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q131390321",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Tiago Volpi",
+   "club": "Bragantino",
+   "clubId": "Q541744",
+   "qid": "Q7800068",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Yeferson Soteldo",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "country": "Venezuela",
+   "pos": [
+    "ATA",
     "MEI"
    ]
   },
@@ -1087,90 +1535,10 @@
    ]
   },
   {
-   "name": "Agustin Rossi",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q20736318",
-   "country": "Argentina",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Andrew",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q111940807",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Bruno Henrique",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q19956526",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Danilo",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q437329",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Emerson Royal",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q30123152",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Erick Pulgar",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q16911636",
-   "country": "Chile",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Evertton Araújo",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q126365061",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Giorgian de Arrascaeta",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q13578003",
-   "country": "Uruguai",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Gonzalo Plata",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q60842120",
+   "name": "Wesley",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q20716703",
    "country": "Brasil",
    "pos": [
     "ATA",
@@ -1178,53 +1546,21 @@
    ]
   },
   {
-   "name": "Guillermo Varela",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q13422031",
-   "country": "Uruguai",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Jorge Carrascal",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q19362872",
+   "name": "Kerwin Vargas",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q109349059",
    "country": "Colômbia",
    "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Jorginho",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q3810078",
-   "country": "Itália",
-   "pos": [
-    "MEI",
-    "DEF"
-   ]
-  },
-  {
-   "name": "Lucas Paquetá",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q30089624",
-   "country": "Brasil",
-   "pos": [
+    "ATA",
     "MEI"
    ]
   },
   {
-   "name": "Luiz Araújo",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q25175962",
+   "name": "Leozinho",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "br-athletico-pr-leozinho",
    "country": "Brasil",
    "pos": [
     "ATA",
@@ -1232,113 +1568,65 @@
    ]
   },
   {
-   "name": "Léo Ortiz",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q55816003",
-   "country": "Brasil",
+   "name": "Thiago Borbas",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q99673891",
+   "country": "Uruguai",
    "pos": [
-    "DEF",
-    "MEI"
+    "ATA"
    ]
   },
   {
-   "name": "Léo Pereira",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q18199184",
-   "country": "Brasil",
+   "name": "Alan Saldivia",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q120434440",
+   "country": "Uruguai",
    "pos": [
     "DEF"
    ]
   },
   {
-   "name": "Nicolás de la Cruz",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q20994037",
+   "name": "Cauan Barros",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q116985588",
    "country": "Brasil",
    "pos": [
     "MEI",
-    "ATA"
+    "DEF"
    ]
   },
   {
-   "name": "Pedro",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q115805053",
-   "country": "Brasil",
+   "name": "Marino Hinestroza",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q106766381",
+   "country": "Colômbia",
    "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Samuel Lino",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q67222776",
-   "country": "Brasil",
-   "pos": [
+    "ATA",
     "MEI"
    ]
   },
   {
-   "name": "Sandro",
-   "club": "Flamengo",
-   "clubId": "Q17479",
-   "qid": "Q551192",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Vitão",
-   "club": "Flamengo",
-   "clubId": "Q17479",
+   "name": "Wallace",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q15690382",
    "country": "Brasil",
    "pos": [
     "DEF"
    ]
   },
   {
-   "name": "Acosta",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q15696665",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Fábio",
-   "club": "Fluminense",
-   "clubId": "Q80987",
+   "name": "Cássio",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q920039",
    "country": "Brasil",
    "pos": [
     "GOL"
-   ]
-  },
-  {
-   "name": "Ganso",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Germán Cano",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q3761170",
-   "country": "Argentina",
-   "pos": [
-    "ATA"
    ]
   },
   {
@@ -1353,30 +1641,10 @@
    ]
   },
   {
-   "name": "Guilherme Arana",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q19559974",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Hulk",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q62786",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Hércules",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q111948991",
+   "name": "João Cruz",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q127417126",
    "country": "Brasil",
    "pos": [
     "MEI",
@@ -1384,42 +1652,194 @@
    ]
   },
   {
-   "name": "Ignácio",
-   "club": "Fluminense",
-   "clubId": "Q80987",
+   "name": "Bruno Fuchs",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q66685601",
    "country": "Brasil",
    "pos": [
     "DEF"
    ]
   },
   {
-   "name": "Jefferson Savarino",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q20735677",
-   "country": "Venezuela",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "John Kennedy",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q105393903",
+   "name": "Matheuzinho",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "Q124609177",
    "country": "Brasil",
    "pos": [
+    "MEI",
     "ATA"
    ]
   },
   {
-   "name": "Juan Pablo Freytes",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q61745498",
+   "name": "Bernard",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q137242",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "André",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Erick Pulga",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q117194591",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Luis Sinisterra",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q26838145",
+   "country": "Colômbia",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Artur",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q28777389",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Cristian Medina",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "Q85713528",
+   "country": "Argentina",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Erick",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Nahuel Ferraresi",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "Q30301948",
+   "country": "Venezuela",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Alix",
+   "club": "Bragantino",
+   "clubId": "Q541744",
+   "qid": "br-bragantino-alix",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Jacy",
+   "club": "Coritiba",
+   "clubId": "Q478317",
+   "qid": "Q85770498",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Lucas Villalba",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q5981950",
    "country": "Argentina",
    "pos": [
     "DEF"
+   ]
+  },
+  {
+   "name": "Wendell",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Willian Arão",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q2035459",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Eduardo",
+   "club": "Mirassol",
+   "clubId": "Q2622870",
+   "qid": "Q5340648",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Matheus Henrique",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q56633268",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Matheus Martins",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "Q105977735",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
    ]
   },
   {
@@ -1433,19 +1853,219 @@
    ]
   },
   {
-   "name": "Kevin Serna",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q122723624",
-   "country": "Colômbia",
+   "name": "Danielzinho",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q55364031",
+   "country": "Brasil",
    "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Sabino",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q56368094",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Domingos Duarte",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q18205836",
+   "country": "Portugal",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Santos",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Guido Herrera",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q5888110",
+   "country": "Argentina",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Sergio Rochet",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "qid": "Q17086753",
+   "country": "Uruguai",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Saúl Ñíguez",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q912172",
+   "country": "Espanha",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Gabriel Batista",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "Q47495833",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Jesse Lingard",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q6186603",
+   "country": "Inglaterra",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Dudu",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q1341709",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
     "MEI"
    ]
   },
   {
-   "name": "Martinelli",
+   "name": "Ganso",
    "club": "Fluminense",
    "clubId": "Q80987",
+   "qid": "br-fluminense-ganso",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Ademir",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q20916829",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Robert Arboleda",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q22082660",
+   "country": "Equador",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Ferreirinha",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "br-sao-paulo-ferreirinha",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Tomás Pochettino",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "Q19277762",
+   "country": "Argentina",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Tiquinho Soares",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "Q19985279",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Alex Muralha",
+   "club": "Mirassol",
+   "clubId": "Q2622870",
+   "qid": "Q15401973",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Yago Pikachu",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "qid": "Q10394490",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Juan Pablo Freytes",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q61745498",
+   "country": "Argentina",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Wesley Natã",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q120015678",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Alexsander",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q115804294",
    "country": "Brasil",
    "pos": [
     "MEI",
@@ -1453,22 +2073,627 @@
    ]
   },
   {
-   "name": "Natã",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "qid": "Q120015678",
+   "name": "Gustavinho",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q117031970",
    "country": "Brasil",
    "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Miguelito",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "br-santos-miguelito",
+   "country": "Bolívia",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Gabriel Menino",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q60842145",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
     "MEI"
    ]
   },
   {
-   "name": "Nonato",
-   "club": "Fluminense",
-   "clubId": "Q80987",
+   "name": "Jeffinho",
+   "club": "Botafogo",
+   "clubId": "Q80958",
+   "qid": "Q112819181",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "André Ramalho",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q522418",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Negueba",
+   "club": "Mirassol",
+   "clubId": "Q2622870",
+   "qid": "Q2015848",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Alef Manga",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "qid": "Q106643466",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "João Victor",
+   "club": "Mirassol",
+   "clubId": "Q2622870",
+   "qid": "Q107284347",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Rodrigo Nestor",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q64746890",
    "country": "Brasil",
    "pos": [
     "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Arthur Gabriel",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Carlos Cuesta",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q26838147",
+   "country": "Colômbia",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Damián Bobadilla",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q116223348",
+   "country": "Paraguai",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Dell",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q133862843",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Gabriel Rojas",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "country": "Argentina",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Igor Formiga",
+   "club": "Mirassol",
+   "clubId": "Q2622870",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Raniele",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q106714098",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Ruan",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "br-atletico-mg-ruan",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Wallace Yan",
+   "club": "Bragantino",
+   "clubId": "Q541744",
+   "qid": "Q130635636",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Gastón Benavídez",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q105487213",
+   "country": "Argentina",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Maycon",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q22958501",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "David Duarte",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "br-bahia-duarte",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Christian Oliva",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q50807612",
+   "country": "Uruguai",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Gonzalo Escobar",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q28012403",
+   "country": "Argentina",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Fagner",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q932827",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Nuno Moreira",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q108607331",
+   "country": "Portugal",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Tetê",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q60842153",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Gustavo Scarpa",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q19709176",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Cristian Pavón",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q16553648",
+   "country": "Argentina",
+   "pos": [
+    "ATA",
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Gabriel Taliari",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Mycael",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q116780485",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Giovanni Augusto",
+   "club": "Chapecoense",
+   "clubId": "Q2536715",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Andrew",
+   "club": "Flamengo",
+   "clubId": "Q17479",
+   "qid": "Q111940807",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Jajá",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "qid": "br-remo-jaja",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Kanu",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "br-bahia-kanu",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Marinho",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "br-vitoria-marinho",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Walter Kannemann",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q3612361",
+   "country": "Argentina",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Martin Braithwaite",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q2440999",
+   "country": "Dinamarca",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Thiago Maia",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "qid": "Q18394141",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Bruno Rodrigues",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "br-cruzeiro-bruno-rodrigues",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Riquelme",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "br-fluminense-riquelme",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Diógenes",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q124528484",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "João Alencar",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "br-santos-joao-alencar",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "João Ananias",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q19938261",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Rodrigo Moledo",
+   "club": "Coritiba",
+   "clubId": "Q478317",
+   "qid": "Q2073247",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Diego Tarzia",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "Q126357718",
+   "country": "Argentina",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "João Pedro Tchoca",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "br-corinthians-joao-pedro-tchoca",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "André Carrillo",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q1155889",
+   "country": "Peru",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Gui Negão",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q134884860",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Dieguinho",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q135439519",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Zé Ivaldo",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "qid": "br-remo-ze-ivaldo",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Zé Welison",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "qid": "Q18468006",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Rômulo",
+   "club": "Furia",
+   "qid": "br-furia-romulo",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Raí",
+   "club": "Juventude",
+   "clubId": "Q910453",
+   "qid": "Q111940678",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Mandaca",
+   "club": "Juventude",
+   "clubId": "Q910453",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Maílton",
+   "club": "Fortaleza",
+   "clubId": "Q188841",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Khellven",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q65718617",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Gustavo Martins",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "Q107011960",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Bruno Duarte",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "br-vasco-bruno-duarte",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Willian José",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "Q2469796",
+   "country": "Brasil",
+   "pos": [
     "ATA"
    ]
   },
@@ -1484,16 +2709,6 @@
    ]
   },
   {
-   "name": "Riquelme",
-   "club": "Fluminense",
-   "clubId": "Q80987",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
    "name": "Rodrigo Castillo",
    "club": "Fluminense",
    "clubId": "Q80987",
@@ -1504,31 +2719,275 @@
    ]
   },
   {
-   "name": "Thiago Silva",
+   "name": "Alan Franco",
+   "club": "Atlético-MG",
+   "clubId": "Q270995",
+   "qid": "Q56164119",
+   "country": "Equador",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Ignácio",
    "club": "Fluminense",
    "clubId": "Q80987",
-   "qid": "Q210453",
+   "qid": "br-fluminense-ignacio",
    "country": "Brasil",
    "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Baralhas",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "Q47537608",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Igor Vinícius",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q24006191",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
     "MEI"
    ]
   },
   {
-   "name": "Xavier",
+   "name": "Willian Machado",
+   "club": "Mirassol",
+   "clubId": "Q2622870",
+   "qid": "Q130646709",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Doma",
+   "club": "Chapecoense",
+   "clubId": "Q2536715",
+   "qid": "br-chapecoense-doma",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Marllon",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "qid": "br-remo-marilon",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Ryan Francisco",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q124663099",
+   "country": "Brasil",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Breno Lopes",
+   "club": "Coritiba",
+   "clubId": "Q478317",
+   "qid": "Q101230488",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Nonato",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "br-fluminense-nonato",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Ramon",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "br-vitoria-ramon",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Emmanuel Martínez",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "Q21152705",
+   "country": "Argentina",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Samuel Xavier",
    "club": "Fluminense",
    "clubId": "Q80987",
    "qid": "Q23639381",
    "country": "Brasil",
    "pos": [
+    "DEF",
     "MEI"
    ]
   },
   {
-   "name": "João Ricardo",
-   "club": "Fortaleza",
-   "clubId": "Q188841",
+   "name": "Marcelo Rangel",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "qid": "Q76822551",
    "country": "Brasil",
    "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Matheus Cunha",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "qid": "Q110882015",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Marcinho",
+   "club": "Chapecoense",
+   "clubId": "Q2536715",
+   "qid": "br-chapecoense-marcinho",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Carlos Coronel",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q21518688",
+   "country": "Paraguai",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Léo Vieira",
+   "club": "Bahia",
+   "clubId": "Q198032",
+   "qid": "br-bahia-leo-vieira",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Bruno Bertinato",
+   "club": "Palmeiras",
+   "clubId": "Q80964",
+   "qid": "Q116815357",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "João Paulo",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "br-santos-joao-paulo",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Yannick Bolasie",
+   "club": "Chapecoense",
+   "clubId": "Q2536715",
+   "qid": "Q4022527",
+   "country": "RD Congo",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Zakaria Labyad",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q144616",
+   "country": "Marrocos",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Kayke Ferrari",
+   "club": "Corinthians",
+   "clubId": "Q35933",
+   "qid": "Q126936258",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Chico Kim",
+   "club": "Mirassol",
+   "clubId": "Q2622870",
+   "qid": "br-mirassol-chico-kim",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Robson",
+   "club": "Furia",
+   "qid": "br-furia-robson",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Vitinho",
+   "club": "Fortaleza",
+   "clubId": "Q188841",
+   "qid": "Q14584722",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
     "MEI"
    ]
   },
@@ -1538,6 +2997,276 @@
    "clubId": "Q188841",
    "qid": "Q72981067",
    "country": "Argentina",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Janderson",
+   "club": "Vila Nova",
+   "clubId": "Q1513287",
+   "qid": "Q68327658",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Iago",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q55281318",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Lucas Piton",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q66678685",
+   "country": "Itália",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Rony",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q28748046",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Gilberto",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Juan Felipe Aguirre",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q51060159",
+   "country": "Colômbia",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Cacá",
+   "club": "Vitória",
+   "clubId": "Q274465",
+   "qid": "Q59205578",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Pedro Rocha",
+   "club": "Coritiba",
+   "clubId": "Q478317",
+   "qid": "br-coritiba-rocha",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Luan Peres",
+   "club": "Santos",
+   "clubId": "Q80955",
+   "qid": "Q19818652",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Anthoni",
+   "club": "Internacional",
+   "clubId": "Q80845",
+   "qid": "br-internacional-anthoni",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Camilo",
+   "club": "Chapecoense",
+   "clubId": "Q2536715",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Gabriel Grando",
+   "club": "Grêmio",
+   "clubId": "Q221695",
+   "qid": "br-gremio-gabriel-grando",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Germán Cano",
+   "club": "Fluminense",
+   "clubId": "Q80987",
+   "qid": "Q3761170",
+   "country": "Argentina",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Juninho",
+   "club": "Furia",
+   "qid": "Q50841898",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Jandrei",
+   "club": "Juventude",
+   "clubId": "Q910453",
+   "qid": "Q29224175",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "João Ricardo",
+   "club": "Fortaleza",
+   "clubId": "Q188841",
+   "qid": "br-fortaleza-joao-ricardo",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Luiz Fernando",
+   "club": "Fortaleza",
+   "clubId": "Q188841",
+   "qid": "Q10320730",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Ronald",
+   "club": "Fortaleza",
+   "clubId": "Q188841",
+   "qid": "br-fortaleza-ronald",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Ryan",
+   "club": "Fortaleza",
+   "clubId": "Q188841",
+   "qid": "Q117190807",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Cleiton",
+   "club": "Bragantino",
+   "clubId": "Q541744",
+   "qid": "br-bragantino-cleiton",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Rafael Tolói",
+   "club": "São Paulo",
+   "clubId": "Q38568",
+   "qid": "Q3928977",
+   "country": "Itália",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Luiz Gustavo",
+   "club": "Athletico-PR",
+   "clubId": "Q506832",
+   "qid": "Q329451",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Pedro Rangel",
+   "club": "Coritiba",
+   "clubId": "Q478317",
+   "qid": "Q117210030",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Léo Aragão",
+   "club": "Cruzeiro",
+   "clubId": "Q188277",
+   "qid": "Q131763823",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Jordi",
+   "club": "Furia",
+   "qid": "br-furia-jordi",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Alisson Safira",
+   "club": "Juventude",
+   "clubId": "Q910453",
+   "qid": "Q55632317",
+   "country": "Brasil",
    "pos": [
     "ATA"
    ]
@@ -1559,57 +3288,6 @@
    "qid": "Q6696266",
    "country": "Brasil",
    "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Luiz Fernando",
-   "club": "Fortaleza",
-   "clubId": "Q188841",
-   "qid": "Q10320730",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Pedro Henrique",
-   "club": "Fortaleza",
-   "clubId": "Q188841",
-   "qid": "Q84345880",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Rodriguinho",
-   "club": "Fortaleza",
-   "clubId": "Q188841",
-   "qid": "Q3940035",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Ronald",
-   "club": "Fortaleza",
-   "clubId": "Q188841",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "DEF"
-   ]
-  },
-  {
-   "name": "Ryan",
-   "club": "Fortaleza",
-   "clubId": "Q188841",
-   "qid": "Q117190807",
-   "country": "Brasil",
-   "pos": [
     "MEI",
     "DEF"
    ]
@@ -1625,37 +3303,20 @@
    ]
   },
   {
-   "name": "Vitinho",
-   "club": "Fortaleza",
-   "clubId": "Q188841",
-   "qid": "Q14584722",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Jesus",
-   "club": "Furia",
-   "country": "Brasil",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Jordi",
-   "club": "Furia",
+   "name": "Helton Leite",
+   "club": "Vila Nova",
+   "clubId": "Q1513287",
+   "qid": "Q10294597",
    "country": "Brasil",
    "pos": [
     "GOL"
    ]
   },
   {
-   "name": "Juninho",
-   "club": "Furia",
-   "qid": "Q50841898",
+   "name": "Marquinhos Gabriel",
+   "club": "Vila Nova",
+   "clubId": "Q1513287",
+   "qid": "Q961889",
    "country": "Brasil",
    "pos": [
     "MEI",
@@ -1663,12 +3324,110 @@
    ]
   },
   {
-   "name": "Madson",
-   "club": "Furia",
+   "name": "Marcelinho",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "qid": "br-remo-marcelinho",
    "country": "Brasil",
    "pos": [
     "DEF",
     "MEI"
+   ]
+  },
+  {
+   "name": "Carvalheira",
+   "club": "Chapecoense",
+   "clubId": "Q2536715",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Anderson",
+   "club": "Chapecoense",
+   "clubId": "Q2536715",
+   "qid": "br-chapecoense-anderson",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
+   ]
+  },
+  {
+   "name": "Diogo Barbosa",
+   "club": "Juventude",
+   "clubId": "Q910453",
+   "qid": "Q5279185",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI",
+    "ATA"
+   ]
+  },
+  {
+   "name": "Aderlan",
+   "club": "Juventude",
+   "clubId": "Q910453",
+   "qid": "br-juventude-aderlan",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Pedro Henrique",
+   "club": "Fortaleza",
+   "clubId": "Q188841",
+   "qid": "Q84345880",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "João Vieira",
+   "club": "Vila Nova",
+   "clubId": "Q1513287",
+   "country": "Brasil",
+   "pos": [
+    "MEI",
+    "DEF"
+   ]
+  },
+  {
+   "name": "Everton Galdino",
+   "club": "Vila Nova",
+   "clubId": "Q1513287",
+   "qid": "br-vila-nova-galdino",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Claudio Spinelli",
+   "club": "Vasco",
+   "clubId": "Q5014111",
+   "qid": "Q29951707",
+   "country": "Argentina",
+   "pos": [
+    "ATA"
+   ]
+  },
+  {
+   "name": "Ivan",
+   "club": "Remo",
+   "clubId": "Q2552872",
+   "qid": "Q65030052",
+   "country": "Brasil",
+   "pos": [
+    "GOL"
    ]
   },
   {
@@ -1682,92 +3441,9 @@
    ]
   },
   {
-   "name": "Oyama",
+   "name": "Madson",
    "club": "Furia",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "DEF"
-   ]
-  },
-  {
-   "name": "Paiva",
-   "club": "Furia",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Patrick",
-   "club": "Furia",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Robson",
-   "club": "Furia",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Rômulo",
-   "club": "Furia",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Carlos Vinícius",
-   "club": "Grêmio",
-   "clubId": "Q221695",
-   "qid": "Q35694605",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Francis Amuzu",
-   "club": "Grêmio",
-   "clubId": "Q221695",
-   "qid": "Q46696898",
-   "country": "Gana",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Gabriel Grando",
-   "club": "Grêmio",
-   "clubId": "Q221695",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Gustavo Martins",
-   "club": "Grêmio",
-   "clubId": "Q221695",
-   "qid": "Q107011960",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Marlon",
-   "club": "Grêmio",
-   "clubId": "Q221695",
-   "qid": "Q17318574",
+   "qid": "br-furia-madson",
    "country": "Brasil",
    "pos": [
     "DEF",
@@ -1775,169 +3451,10 @@
    ]
   },
   {
-   "name": "Martin Braithwaite",
-   "club": "Grêmio",
-   "clubId": "Q221695",
-   "qid": "Q2440999",
-   "country": "Dinamarca",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Wallace",
-   "club": "Grêmio",
-   "clubId": "Q221695",
-   "qid": "Q15690382",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Walter Kannemann",
-   "club": "Grêmio",
-   "clubId": "Q221695",
-   "qid": "Q3612361",
-   "country": "Argentina",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Weverton",
-   "club": "Grêmio",
-   "clubId": "Q221695",
-   "qid": "Q8040741",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Anthoni",
-   "club": "Internacional",
-   "clubId": "Q80845",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Gomes",
-   "club": "Internacional",
-   "clubId": "Q80845",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Johan Carbonero",
-   "club": "Internacional",
-   "clubId": "Q80845",
-   "qid": "Q59644108",
-   "country": "Colômbia",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Matheus Cunha",
-   "club": "Internacional",
-   "clubId": "Q80845",
-   "qid": "Q110882015",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Patrick",
-   "club": "Internacional",
-   "clubId": "Q80845",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Sergio Rochet",
-   "club": "Internacional",
-   "clubId": "Q80845",
-   "qid": "Q17086753",
-   "country": "Uruguai",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Thiago Maia",
-   "club": "Internacional",
-   "clubId": "Q80845",
-   "qid": "Q18394141",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Vitinho",
-   "club": "Internacional",
-   "clubId": "Q80845",
-   "qid": "Q55363868",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Aderlan",
+   "name": "Rodrigo Sam",
    "club": "Juventude",
    "clubId": "Q910453",
-   "country": "Brasil",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Alisson Safira",
-   "club": "Juventude",
-   "clubId": "Q910453",
-   "qid": "Q55632317",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Fábio Lima",
-   "club": "Juventude",
-   "clubId": "Q910453",
-   "qid": "Q124818578",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Jandrei",
-   "club": "Juventude",
-   "clubId": "Q910453",
-   "qid": "Q29224175",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Marcos Paulo",
-   "club": "Juventude",
-   "clubId": "Q910453",
-   "qid": "Q10325472",
+   "qid": "Q19577744",
    "country": "Brasil",
    "pos": [
     "DEF"
@@ -1954,867 +3471,24 @@
    ]
   },
   {
-   "name": "Raí",
+   "name": "Lucas Mineiro",
    "club": "Juventude",
    "clubId": "Q910453",
-   "qid": "Q111940678",
+   "qid": "Q27929671",
    "country": "Brasil",
    "pos": [
     "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Rodrigo Sam",
-   "club": "Juventude",
-   "clubId": "Q910453",
-   "qid": "Q19577744",
-   "country": "Brasil",
-   "pos": [
     "DEF"
    ]
   },
   {
-   "name": "Alex Muralha",
-   "club": "Mirassol",
-   "clubId": "Q2622870",
-   "qid": "Q15401973",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Chico Kim",
-   "club": "Mirassol",
-   "clubId": "Q2622870",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Eduardo",
-   "club": "Mirassol",
-   "clubId": "Q2622870",
-   "qid": "Q5340648",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "João Victor",
-   "club": "Mirassol",
-   "clubId": "Q2622870",
-   "qid": "Q107284347",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Negueba",
-   "club": "Mirassol",
-   "clubId": "Q2622870",
-   "qid": "Q2015848",
+   "name": "Rodriguinho",
+   "club": "Fortaleza",
+   "clubId": "Q188841",
+   "qid": "Q3940035",
    "country": "Brasil",
    "pos": [
     "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Walter",
-   "club": "Mirassol",
-   "clubId": "Q2622870",
-   "qid": "Q545249",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Willian Machado",
-   "club": "Mirassol",
-   "clubId": "Q2622870",
-   "qid": "Q130646709",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Agustin Giay",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Alexander Barboza",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "country": "Uruguai",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Bruno Bertinato",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q116815357",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Bruno Fuchs",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q66685601",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Carlos Miguel",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q115518500",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Freitas",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q120015668",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Gustavo Gómez",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q1033783",
-   "country": "Paraguai",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Jhon Arias",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q65378670",
-   "country": "Colômbia",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Joaquín Piquerez",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q35066458",
-   "country": "Uruguai",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Khellven",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q65718617",
-   "country": "Brasil",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Lucas Evangelista",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q14755607",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Mauricio",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q65718498",
-   "country": "Paraguai",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Murilo",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Ramón Sosa",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q110160871",
-   "country": "Paraguai",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Vitor Roque",
-   "club": "Palmeiras",
-   "clubId": "Q80964",
-   "qid": "Q111016177",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Alef Manga",
-   "club": "Remo",
-   "clubId": "Q2552872",
-   "qid": "Q106643466",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Ivan",
-   "club": "Remo",
-   "clubId": "Q2552872",
-   "qid": "Q65030052",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Jajá",
-   "club": "Remo",
-   "clubId": "Q2552872",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Marcelinho",
-   "club": "Remo",
-   "clubId": "Q2552872",
-   "country": "Brasil",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Marcelo Rangel",
-   "club": "Remo",
-   "clubId": "Q2552872",
-   "qid": "Q76822551",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Marilon",
-   "club": "Remo",
-   "clubId": "Q2552872",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Yago Pikachu",
-   "club": "Remo",
-   "clubId": "Q2552872",
-   "qid": "Q10394490",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Zé Ivaldo",
-   "club": "Remo",
-   "clubId": "Q2552872",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Zé Welison",
-   "club": "Remo",
-   "clubId": "Q2552872",
-   "qid": "Q18468006",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "DEF"
-   ]
-  },
-  {
-   "name": "Christian Oliva",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q50807612",
-   "country": "Uruguai",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Diógenes",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q124528484",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Everton",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q488139",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Gabriel Barbosa",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q13646572",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Gabriel Brazão",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q58447210",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Gabriel Menino",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q60842145",
-   "country": "Brasil",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Gonzalo Escobar",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q28012403",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Gustavinho",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q117031970",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "DEF"
-   ]
-  },
-  {
-   "name": "Igor Vinícius",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q24006191",
-   "country": "Brasil",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "João Alencar",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "João Ananias",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q19938261",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "João Paulo",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Luan Peres",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q19818652",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Lucas Veríssimo",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q22703917",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Melo",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q39667548",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Miguelito",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "country": "Bolívia",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Neymar",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q142794",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Philippe Coutinho",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q311872",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Rodinei",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q20048828",
-   "country": "Brasil",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Rony",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q28748046",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Willian Arão",
-   "club": "Santos",
-   "clubId": "Q80955",
-   "qid": "Q2035459",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Antônio",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q98098885",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Artur",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q28777389",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Carlos Coronel",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q21518688",
-   "country": "Paraguai",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Damián Bobadilla",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q116223348",
-   "country": "Paraguai",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Danielzinho",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q55364031",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Domingos Duarte",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q18205836",
-   "country": "Portugal",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Ferreirinha",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Iago",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q55281318",
-   "country": "Brasil",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Jonathan Calleri",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q16298050",
-   "country": "Argentina",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Lucas Moura",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q312886",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Luciano",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q98940104",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Rafael Tolói",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q3928977",
-   "country": "Itália",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Ramon",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q97169033",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Robert Arboleda",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q22082660",
-   "country": "Equador",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Ryan Francisco",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q124663099",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Sabino",
-   "club": "São Paulo",
-   "clubId": "Q38568",
-   "qid": "Q56368094",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Alan Lescano",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q120367509",
-   "country": "Argentina",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Alan Saldivia",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q120434440",
-   "country": "Uruguai",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Andrés Gómez",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q116215934",
-   "country": "Colômbia",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Bruno Duarte",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "country": "Brasil",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Carlos Cuesta",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q26838147",
-   "country": "Colômbia",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Cauan Barros",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q116985588",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Claudio Spinelli",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q29951707",
-   "country": "Argentina",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Facundo Colidio",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q42126337",
-   "country": "Argentina",
-   "pos": [
-    "ATA"
-   ]
-  },
-  {
-   "name": "Lucas Piton",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q66678685",
-   "country": "Itália",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Léo Jardim",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q21020124",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Marino Hinestroza",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q106766381",
-   "country": "Colômbia",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Moreira",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q108607331",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Robert Renan",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q112914550",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Santiago Sosa",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q56378908",
-   "country": "Argentina",
-   "pos": [
-    "MEI",
-    "DEF"
-   ]
-  },
-  {
-   "name": "Thiago Mendes",
-   "club": "Vasco",
-   "clubId": "Q5014111",
-   "qid": "Q18277749",
-   "country": "Brasil",
-   "pos": [
     "MEI"
    ]
   },
@@ -2823,67 +3497,6 @@
    "club": "Vila Nova",
    "clubId": "Q1513287",
    "qid": "Q47540889",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Douglas Mendes",
-   "club": "Vila Nova",
-   "clubId": "Q1513287",
-   "qid": "Q115522187",
-   "country": "Brasil",
-   "pos": [
-    "DEF"
-   ]
-  },
-  {
-   "name": "Gabriel",
-   "club": "Vila Nova",
-   "clubId": "Q1513287",
-   "qid": "Q961889",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Galdino",
-   "club": "Vila Nova",
-   "clubId": "Q1513287",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Hayner",
-   "club": "Vila Nova",
-   "clubId": "Q1513287",
-   "country": "Brasil",
-   "pos": [
-    "DEF",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Helton Leite",
-   "club": "Vila Nova",
-   "clubId": "Q1513287",
-   "qid": "Q10294597",
-   "country": "Brasil",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Janderson",
-   "club": "Vila Nova",
-   "clubId": "Q1513287",
-   "qid": "Q68327658",
    "country": "Brasil",
    "pos": [
     "ATA",
@@ -2901,10 +3514,18 @@
    ]
   },
   {
-   "name": "Baralhas",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "qid": "Q47537608",
+   "name": "Patrick",
+   "club": "Furia",
+   "qid": "br-furia-patrick",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Luis Oyama",
+   "club": "Furia",
+   "qid": "br-furia-oyama",
    "country": "Brasil",
    "pos": [
     "MEI",
@@ -2912,92 +3533,18 @@
    ]
   },
   {
-   "name": "Cacá",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "qid": "Q59205578",
+   "name": "Léo Naldi",
+   "club": "Furia",
    "country": "Brasil",
    "pos": [
+    "MEI",
     "DEF"
    ]
   },
   {
-   "name": "Diego Tarzia",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "qid": "Q126357718",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Emanuel Britez",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "qid": "Q52418817",
-   "country": "Argentina",
-   "pos": [
-    "MEI"
-   ]
-  },
-  {
-   "name": "Emmanuel Martinez",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "qid": "Q21152705",
-   "country": "Argentina",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Erick",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "qid": "Q56070722",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Lucas Arcanjo",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "qid": "Q123353427",
-   "country": "Brasil",
-   "pos": [
-    "GOL"
-   ]
-  },
-  {
-   "name": "Marinho",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "country": "Brasil",
-   "pos": [
-    "ATA",
-    "MEI"
-   ]
-  },
-  {
-   "name": "Matheuzinho",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "qid": "Q124609177",
-   "country": "Brasil",
-   "pos": [
-    "MEI",
-    "ATA"
-   ]
-  },
-  {
-   "name": "Ramon",
-   "club": "Vitória",
-   "clubId": "Q274465",
+   "name": "Maykon Jesus",
+   "club": "Furia",
+   "qid": "br-furia-jesus",
    "country": "Brasil",
    "pos": [
     "DEF",
@@ -3005,9 +3552,9 @@
    ]
   },
   {
-   "name": "Renê",
-   "club": "Vitória",
-   "clubId": "Q274465",
+   "name": "Vinícius Paiva",
+   "club": "Furia",
+   "qid": "br-furia-paiva",
    "country": "Brasil",
    "pos": [
     "ATA",
@@ -3015,12 +3562,44 @@
    ]
   },
   {
-   "name": "Tomás Pochettino",
-   "club": "Vitória",
-   "clubId": "Q274465",
-   "qid": "Q19277762",
-   "country": "Argentina",
+   "name": "Marcos Paulo",
+   "club": "Juventude",
+   "clubId": "Q910453",
+   "qid": "Q10325472",
+   "country": "Brasil",
    "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Fábio Lima",
+   "club": "Juventude",
+   "clubId": "Q910453",
+   "qid": "Q124818578",
+   "country": "Brasil",
+   "pos": [
+    "ATA",
+    "MEI"
+   ]
+  },
+  {
+   "name": "Douglas Mendes",
+   "club": "Vila Nova",
+   "clubId": "Q1513287",
+   "qid": "Q115522187",
+   "country": "Brasil",
+   "pos": [
+    "DEF"
+   ]
+  },
+  {
+   "name": "Hayner",
+   "club": "Vila Nova",
+   "clubId": "Q1513287",
+   "qid": "br-vila-nova-hayner",
+   "country": "Brasil",
+   "pos": [
+    "DEF",
     "MEI"
    ]
   }
