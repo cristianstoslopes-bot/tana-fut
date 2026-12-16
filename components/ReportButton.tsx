@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { sendReport } from '@/lib/remote';
+import { whatsappLink } from '@/lib/contact';
 
 export default function ReportButton({ target }: { target: string }) {
   const [open, setOpen] = useState(false);
@@ -23,6 +24,9 @@ export default function ReportButton({ target }: { target: string }) {
       <div className="flex gap-2">
         <button className="btn-neon min-h-9 text-sm" disabled={text.trim().length < 5}>Enviar</button>
         <button type="button" className="btn-ghost min-h-9 text-sm" onClick={() => setOpen(false)}>Cancelar</button>
+        <a className="btn-ghost min-h-9 text-sm" href={whatsappLink(`Erro no TANA FUT (${target}): ${text.trim()}`)} target="_blank" rel="noopener noreferrer">
+          Mandar no WhatsApp
+        </a>
       </div>
     </form>
   );

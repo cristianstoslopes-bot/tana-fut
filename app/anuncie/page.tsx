@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { ADS_LINK, WHATSAPP_LABEL } from '@/lib/contact';
 
 export const metadata: Metadata = { title: 'Anuncie no TANA FUT', description: 'Formatos de publicidade no TANA FUT.' };
 
@@ -12,7 +13,7 @@ const FORMATS = [
 
 export default function Anuncie() {
   const contact = process.env.NEXT_PUBLIC_ADS_CONTACT;
-  const href = contact ? (contact.includes('@') && !contact.startsWith('http') ? `mailto:${contact}?subject=Anúncio no TANA FUT` : contact) : null;
+  const href = contact ? (contact.includes('@') && !contact.startsWith('http') ? `mailto:${contact}?subject=Anúncio no TANA FUT` : contact) : ADS_LINK;
   return (
     <div className="mx-auto max-w-3xl space-y-6 py-8">
       <h1 className="h-display text-6xl">Anuncie no TANA FUT</h1>
@@ -25,15 +26,14 @@ export default function Anuncie() {
           </div>
         ))}
       </div>
-      {href ? (
-        <a className="btn-gold inline-flex" href={href}>
-          Falar sobre anúncio
-        </a>
-      ) : (
-        <p className="rounded-2xl border border-gold/40 bg-gold/10 p-4 text-sm">
-          <b className="text-gold">Contato ainda não configurado.</b> O dono do site precisa definir a variável <code>NEXT_PUBLIC_ADS_CONTACT</code> (e-mail ou link de WhatsApp) na Vercel para este botão aparecer.
+      <div className="card space-y-3 p-5">
+        <p>
+          Fale direto pelo WhatsApp: <b className="text-gold">{WHATSAPP_LABEL}</b>
         </p>
-      )}
+        <a className="btn-gold inline-flex" href={href} target="_blank" rel="noopener noreferrer">
+          Falar sobre anúncio no WhatsApp
+        </a>
+      </div>
       <Link className="btn-ghost inline-flex" href="/">
         Voltar ao início
       </Link>
