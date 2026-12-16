@@ -12,6 +12,14 @@ import Grade from './Grade';
 import MaisOuMenos from './MaisOuMenos';
 import OrdemCerta from './OrdemCerta';
 import SuperDraft from './SuperDraft';
+import QuemEOCraque from './QuemEOCraque';
+import CampoMinado from './CampoMinado';
+import ListaCompleta from './ListaCompleta';
+import PressaoAlta from './PressaoAlta';
+import Temperatura from './Temperatura';
+import Corrente from './Corrente';
+import JogoDaVelha from './JogoDaVelha';
+import Impostor from './Impostor';
 import { QuizJogador, Trivia, ConhecimentoGeral, QueSelecao, Mercado, QuemENaFoto } from './simple';
 
 /** Jogos solo, indexados pelo slug de lib/games.ts. Os modos multiplayer abrem /multiplayer. */
@@ -34,4 +42,12 @@ export const GAME_COMPONENTS: Record<string, ComponentType<GameProps>> = {
   'ordem-certa': OrdemCerta,
   'super-draft': SuperDraft,
   'conhecimento-geral': ConhecimentoGeral,
+  'quem-e-o-craque': QuemEOCraque,
+  'campo-minado': CampoMinado,
+  'lista-completa': ListaCompleta,
+  'pressao-alta': PressaoAlta,
+  temperatura: Temperatura,
+  corrente: Corrente,
+  'jogo-da-velha': JogoDaVelha,
+  impostor: Impostor,
 };

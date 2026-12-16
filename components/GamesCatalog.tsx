@@ -5,7 +5,7 @@ import { GAMES, type GameCategory } from '@/lib/games';
 import { norm } from '@/lib/text';
 import GameCard from './GameCard';
 
-const FILTERS: ('Todos' | GameCategory)[] = ['Todos', 'Desafio', 'Quiz', 'Estratégia', 'Multiplayer'];
+const FILTERS: ('Todos' | GameCategory)[] = ['Todos', 'Desafio', 'Quiz', 'Estratégia', 'Em grupo', 'Multiplayer'];
 
 export default function GamesCatalog() {
   const [f, setF] = useState<(typeof FILTERS)[number]>('Todos');

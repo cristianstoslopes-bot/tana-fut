@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef, useState } from 'react';
-import { GAMES, gameBySlug } from '@/lib/games';
+import { SOLO_GAMES, gameBySlug } from '@/lib/games';
 import { ACHIEVEMENTS, displayName, exportProfile, importProfile, levelName, levelOf, resetProfile, setNick, useMounted, useProfile } from '@/lib/profile';
 import { Loading } from './kit';
 
@@ -38,7 +38,7 @@ export default function ProfilePage() {
           {[
             ['Partidas', p.history.length],
             ['Vitórias', p.history.filter((h) => h.won).length],
-            ['Jogos diferentes', `${played}/${GAMES.length - 4}`],
+            ['Jogos diferentes', `${played}/${SOLO_GAMES.length}`],
             ['Sequência diária', `${p.streak.days} d`],
           ].map(([l, v]) => (
             <div key={l} className="rounded-xl bg-turf p-3">

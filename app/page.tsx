@@ -3,7 +3,7 @@ import { GAMES } from '@/lib/games';
 import GameCard from '@/components/GameCard';
 import { ContinueLink, DailyGrid, Scoreboard } from '@/components/HomeWidgets';
 
-const CATS = ['Desafio', 'Quiz', 'Estratégia'] as const;
+const CATS = ['Desafio', 'Quiz', 'Estratégia', 'Em grupo'] as const;
 
 export default function Home() {
   return (
@@ -11,7 +11,7 @@ export default function Home() {
       <section className="relative overflow-hidden rounded-3xl border border-line bg-gradient-to-br from-[#0d2a1b] via-panel to-pitch p-6 sm:p-10">
         <div aria-hidden className="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border-[18px] border-neon/10" />
         <div aria-hidden className="pointer-events-none absolute -bottom-32 right-24 h-72 w-72 rounded-full bg-neon/10 blur-3xl" />
-        <p className="chip border-neon/40 text-neon">22 modos · 2.000+ jogadores reais · grátis</p>
+        <p className="chip border-neon/40 text-neon">30 modos · 2.000+ jogadores reais · grátis</p>
         <h1 className="h-display mt-4 max-w-3xl text-6xl leading-[0.9] sm:text-8xl">
           Prove que você <span className="text-neon">entende de bola</span>.
         </h1>
@@ -47,7 +47,7 @@ export default function Home() {
 
       {CATS.map((c) => (
         <section key={c}>
-          <h2 className="h-display mb-4 text-4xl">{c === 'Desafio' ? 'Desafios' : c === 'Quiz' ? 'Quizzes' : 'Estratégia'}</h2>
+          <h2 className="h-display mb-4 text-4xl">{c === 'Desafio' ? 'Desafios' : c === 'Quiz' ? 'Quizzes' : c === 'Em grupo' ? 'Em grupo, no mesmo celular' : 'Estratégia'}</h2>
           <div className="grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4">
             {GAMES.filter((g) => g.category === c).map((g) => <GameCard key={g.slug} g={g} />)}
           </div>

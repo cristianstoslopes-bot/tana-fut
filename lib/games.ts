@@ -1,4 +1,4 @@
-export type GameCategory = 'Desafio' | 'Quiz' | 'Estratégia' | 'Multiplayer';
+export type GameCategory = 'Desafio' | 'Quiz' | 'Estratégia' | 'Em grupo' | 'Multiplayer';
 
 export interface GameInfo {
   slug: string;
@@ -51,6 +51,22 @@ export const GAMES: GameInfo[] = [
     rules: ['Para cada vaga do 4-3-3 você vê 3 jogadores e escolhe 1.', 'Força = Índice TANA (fama e prêmios). Entrosamento: mesma seleção ou clube rende bônus.', 'No fim, seu time enfrenta um time sorteado em uma simulação.', 'Pontuação = força + entrosamento + bônus de vitória.'] },
   { slug: 'conhecimento-geral', name: 'Conhecimento Geral', short: 'Dez perguntas que ficam cada vez mais difíceis. Três vidas.', genre: 'Escada de dificuldade', category: 'Quiz', accent: '#FB7185', glyph: '10',
     rules: ['Perguntas de dificuldade crescente.', 'Você tem 3 vidas.', 'Pontos sobem a cada degrau: 50, 75, 100…', 'Chegar ao fim dá bônus de 300.'] },
+  { slug: 'quem-e-o-craque', name: 'Quem é o Craque?', short: 'Chute jogadores e use as pistas de seleção, posição, clube, idade e altura.', genre: 'Adivinhe por atributos', category: 'Desafio', daily: true, tag: 'Novo', accent: '#4ADE80', glyph: '?',
+    rules: ['Existe um craque secreto.', 'Cada chute mostra o que ele tem em comum: verde é igual, amarelo é perto.', 'Setas dizem se o secreto é mais velho/alto ou mais novo/baixo.', '8 chutes.'] },
+  { slug: 'campo-minado', name: 'Campo Minado', short: 'Clique só nos jogadores certos. Há minas escondidas no meio.', genre: 'Campo minado', category: 'Estratégia', tag: 'Novo', accent: '#F87171', glyph: '✹',
+    rules: ['Cada campo tem 16 jogadores e uma condição.', '10 cumprem a condição; 6 são minas.', 'Acerto vale 10; limpar o campo vale +50.', 'Clicou numa mina, o campo acaba. 3 campos.'] },
+  { slug: 'lista-completa', name: 'Lista Completa', short: 'Descubra os 10 jogadores mais famosos de um clube ou seleção.', genre: 'Complete a lista', category: 'Desafio', daily: true, accent: '#FBBF24', glyph: '10',
+    rules: ['A lista tem os 10 mais famosos do banco para a condição.', 'Digite nomes em qualquer ordem.', '150 segundos.', '30 pontos por nome; lista completa vale +200.'] },
+  { slug: 'pressao-alta', name: 'Pressão Alta', short: 'Categorias em sequência rápida: bata a meta de 10 antes do tempo.', genre: 'Contra o relógio', category: 'Desafio', accent: '#FB7185', glyph: '90s',
+    rules: ['Aparece uma categoria (clube, seleção, prêmio, década).', 'Diga qualquer jogador que se encaixe e vem a próxima.', 'Sem repetir jogador. 3 pulos.', 'Meta: 10 acertos em 90 segundos.'] },
+  { slug: 'temperatura', name: 'Temperatura', short: 'Ache o jogador secreto: cada chute diz se está quente ou frio.', genre: 'Proximidade', category: 'Desafio', daily: true, tag: 'Novo', accent: '#F97316', glyph: '°',
+    rules: ['Cada chute recebe de 0° a 100°.', 'Esquenta: mesma seleção, posição, clubes em comum e idade parecida.', 'Os chutes ficam ordenados do mais quente ao mais frio.', 'Até 15 chutes.'] },
+  { slug: 'corrente', name: 'Corrente', short: 'Ligue dois craques por companheiros de time, elo por elo.', genre: 'Ligação entre jogadores', category: 'Estratégia', tag: 'Novo', accent: '#2DD4BF', glyph: '⛓',
+    rules: ['Você recebe um jogador de partida e um de chegada.', 'Cada elo precisa ter jogado no mesmo clube e na mesma época que o anterior.', 'Feche a corrente com o menor número de elos.', 'Até 6 elos.'] },
+  { slug: 'jogo-da-velha', name: 'Jogo da Velha da Bola', short: 'Dois jogadores no mesmo celular: marque casas da grade dizendo nomes certos.', genre: 'Velha com trivia', category: 'Em grupo', accent: '#A3E635', glyph: 'X·O',
+    rules: ['Grade 3×3 com condições nas linhas e colunas.', 'Na sua vez, escolha uma casa e diga um jogador que cumpra as duas.', 'Errou, perde a vez.', 'Três em linha vence.'] },
+  { slug: 'impostor', name: 'Impostor', short: 'Todos sabem o jogador secreto, menos um. Descubram quem é o impostor.', genre: 'Jogo de festa', category: 'Em grupo', tag: 'Novo', accent: '#E879F9', glyph: '?!',
+    rules: ['3 a 10 pessoas, passando o celular.', 'Cada um vê seu papel em segredo.', 'Em roda, cada um dá uma pista sem dizer o nome.', 'Votem em quem é o impostor.'] },
   { slug: 'mp-quiz', name: 'Quiz em Grupo', short: 'Até 8 amigos na mesma sala respondendo ao mesmo tempo.', genre: 'Quiz multiplayer', category: 'Multiplayer', accent: '#22E57A', glyph: '8',
     rules: ['Crie uma sala e mande o código.', '10 perguntas, 15 segundos cada.', 'Pontos por acerto e por velocidade.', 'Ranking da sala ao vivo e revanche.'] },
   { slug: 'mp-duelo', name: 'Duelo X1', short: 'Mano a mano: quem responde primeiro e certo leva o ponto.', genre: 'Head-to-head', category: 'Multiplayer', tag: 'Popular', accent: '#F5C542', glyph: 'X1',

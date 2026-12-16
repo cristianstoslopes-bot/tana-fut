@@ -12,7 +12,7 @@ import { Loading } from './kit';
 import type { GameResult } from './games/types';
 import { GAME_COMPONENTS } from './games';
 
-export default function GameRunner({ slug, daily: dailyRequested }: { slug: string; daily: boolean }) {
+export default function GameRunner({ slug, daily: dailyRequested, challenge }: { slug: string; daily: boolean; challenge?: { seed: string; pts?: number } }) {
   const game = gameBySlug(slug)!;
   const { db, error } = useDB();
   const profile = useProfile();
@@ -45,9 +45,9 @@ export default function GameRunner({ slug, daily: dailyRequested }: { slug: stri
     );
   };
 
-  const restart = (asDaily: boolean) => {
+  const restart = (asDaily: boolean, fixed?: string) => {
     setDaily(asDaily);
-    setSeed(asDaily ? `${day}:${slug}` : `${slug}:${Date.now()}:${Math.random()}`);
+    setSeed(fixed || (asDaily ? `${day}:${slug}` : `${slug.slice(0, 3)}${Date.now().toString(36)}${Math.random().toString(36).slice(2, 6)}`));
     setResult(null);
     setOutcome(null);
     setPhase('play');
@@ -84,6 +84,15 @@ export default function GameRunner({ slug, daily: dailyRequested }: { slug: stri
           </section>
           <section className="card anim-rise flex flex-col gap-3 p-6">
             <h2 className="h-display text-3xl">Escolha o modo</h2>
+            {challenge && (
+              <button className="btn-gold min-h-14 justify-between text-left" onClick={() => restart(false, challenge.seed)}>
+                <span>
+                  Aceitar desafio
+                  <span className="block text-xs font-semibold opacity-80">Mesma partida do seu amigo{challenge.pts !== undefined ? ` · ele fez ${challenge.pts} pts` : ''}</span>
+                </span>
+                <span>→</span>
+              </button>
+            )}
             {game.daily && (
               <button className="btn-gold min-h-14 justify-between text-left" onClick={() => restart(true)}>
                 <span>
@@ -149,6 +158,24 @@ export default function GameRunner({ slug, daily: dailyRequested }: { slug: stri
             >
               {copied ? 'Copiado!' : 'Copiar resultado'}
             </button>
+            {!daily && (
+              <button
+                className="btn-gold"
+                onClick={async () => {
+                  const url = `${location.origin}/jogos/${slug}?desafio=${encodeURIComponent(seed)}&pts=${result.score}`;
+                  const text = `Te desafio no ${game.name} do TANA FUT: fiz ${result.score} pts. Mesma partida aqui:`;
+                  try {
+                    if (navigator.share) await navigator.share({ title: 'TANA FUT', text, url });
+                    else {
+                      await navigator.clipboard.writeText(`${text} ${url}`);
+                      setCopied(true);
+                    }
+                  } catch {}
+                }}
+              >
+                Desafiar amigo
+              </button>
+            )}
             <Link className="btn-ghost" href="/jogos">Outros jogos</Link>
           </div>
           <div className="mt-5 border-t border-line pt-4 text-left">
