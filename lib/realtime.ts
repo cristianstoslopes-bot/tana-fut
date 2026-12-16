@@ -1,0 +1,51 @@
+'use client';
+
+/**
+ * Transporte das salas multiplayer.
+ * - Com Supabase configurado: canal Realtime (broadcast), funciona entre aparelhos pela internet.
+ * - Sem Supabase: BroadcastChannel do navegador, funciona entre abas/janelas do MESMO navegador
+ *   (útil para testar). A interface avisa claramente quando está nesse modo.
+ */
+import { supabase } from './remote';
+
+export type Msg = Record<string, unknown> & { t: string };
+export interface Transport {
+  kind: 'online' | 'local';
+  send: (m: Msg) => void;
+  close: () => void;
+}
+
+export function connectRoom(code: string, onMsg: (m: Msg) => void, onReady?: () => void): Transport {
+  const s = supabase();
+  if (s) {
+    const ch = s.channel(`tanafut:${code}`, { config: { broadcast: { self: false, ack: false } } });
+    ch.on('broadcast', { event: 'm' }, ({ payload }) => onMsg(payload as Msg)).subscribe((status) => {
+      if (status === 'SUBSCRIBED') onReady?.();
+    });
+    return {
+      kind: 'online',
+      send: (m) => void ch.send({ type: 'broadcast', event: 'm', payload: m }),
+      close: () => void s.removeChannel(ch),
+    };
+  }
+  const bc = new BroadcastChannel(`tanafut-room-${code}`);
+  bc.onmessage = (e) => onMsg(e.data as Msg);
+  setTimeout(() => onReady?.(), 0);
+  return { kind: 'local', send: (m) => bc.postMessage(m), close: () => bc.close() };
+}
+
+const ALPHA = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+export function newRoomCode() {
+  let s = '';
+  const a = crypto.getRandomValues(new Uint32Array(5));
+  for (const n of a) s += ALPHA[n % ALPHA.length];
+  return s;
+}
+export const validCode = (c: string) => /^[A-HJ-NP-Z2-9]{5}$/.test(c);
+
+export function markHost(code: string) {
+  try { sessionStorage.setItem('tanafut_host_' + code, '1'); } catch {}
+}
+export function isHost(code: string) {
+  try { return sessionStorage.getItem('tanafut_host_' + code) === '1'; } catch { return false; }
+}

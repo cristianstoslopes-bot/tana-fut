@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pitch: #050b08;
+  --color-turf: #0b1711;
+  --color-panel: #0f1f17;
+  --color-panel2: #142a1f;
+  --color-line: #1f3a2c;
+  --color-neon: #22e57a;
+  --color-neon2: #16c463;
+  --color-gold: #f5c542;
+  --color-ink: #f2f7f3;
+  --color-mute: #9db3a6;
+  --color-dim: #6b8577;
+  --color-bad: #ef4444;
+  --font-display: var(--font-display), 'Arial Narrow', Impact, sans-serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+}
+
+html { color-scheme: dark; scroll-padding-top: 80px; }
+body { background: var(--color-pitch); color: var(--color-ink); overflow-x: clip; }
+* { min-width: 0; }
+::selection { background: var(--color-neon); color: #04140b; }
+:focus-visible { outline: 3px solid var(--color-gold); outline-offset: 2px; }
+
+.bg-field {
+  background:
+    radial-gradient(1200px 500px at 50% -10%, rgb(34 229 122 / 0.14), transparent 60%),
+    repeating-linear-gradient(90deg, rgb(255 255 255 / 0.018) 0 80px, transparent 80px 160px),
+    var(--color-pitch);
+}
+
+@utility card { @apply rounded-2xl border border-line bg-panel; }
+@utility btn { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-line bg-panel2 px-4 py-2 font-bold transition active:scale-[.97] disabled:cursor-not-allowed disabled:opacity-40 enabled:hover:border-neon; }
+@utility btn-neon { @apply btn border-neon bg-neon text-[#04140b] enabled:hover:bg-[#45f293]; }
+@utility btn-gold { @apply btn border-gold bg-gold text-[#1d1503] enabled:hover:bg-[#ffd666]; }
+@utility btn-ghost { @apply btn bg-transparent; }
+@utility input { @apply min-h-12 rounded-xl border border-line bg-turf px-4 text-base outline-none placeholder:text-dim focus:border-neon focus:ring-2 focus:ring-neon/30; }
+@utility chip { @apply inline-flex min-h-10 items-center rounded-full border border-line bg-turf px-3.5 text-sm font-semibold transition hover:border-neon; }
+@utility chip-on { @apply chip border-neon bg-neon text-[#04140b]; }
+@utility h-display { font-family: var(--font-display); @apply leading-[.95] tracking-wide uppercase; }
+@utility opt { @apply flex min-h-14 w-full items-center justify-between gap-3 rounded-xl border border-line bg-panel2 px-4 py-3 text-left font-semibold transition enabled:hover:border-neon; }
+@utility opt-ok { @apply border-neon bg-neon/15 text-neon; }
+@utility opt-bad { @apply border-bad bg-bad/15 text-red-300; }
+
+@keyframes pop { from { transform: scale(.92); opacity: 0 } to { transform: scale(1); opacity: 1 } }
+@keyframes rise { from { transform: translateY(8px); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes shake { 0%,100% { transform: none } 25% { transform: translateX(-6px) } 75% { transform: translateX(6px) } }
+.anim-pop { animation: pop .25s ease-out both }
+.anim-rise { animation: rise .35s ease-out both }
+.anim-shake { animation: shake .3s ease-in-out }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }
