@@ -116,7 +116,7 @@ this_year = datetime.date.today().year
 for k, b in base.items():
     if k in BLACKLIST: continue
     pos = POS_FIX.get(k) or posmap(b['pos'])
-    if not pos or not b['img']: continue
+    if not pos: continue
     if any(x in ('linebacker','running back','coach') for x in b['pos']) and len(b['pos'])<=2 and pos is None: continue
     nat = (b['nats'] or b['cits'] or [None])[0]
     if not nat: continue

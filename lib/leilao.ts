@@ -32,7 +32,7 @@ export interface PoolInfo {
 }
 
 export const POOLS: PoolInfo[] = [
-  { id: 'brasil', name: 'Brasileirão', desc: 'Quem joga no Brasil e os brasileiros em atividade pelo mundo.', tone: 'from-[#0f8a43] to-[#0a5c2d] text-white' },
+  { id: 'brasil', name: 'Brasileirão', desc: 'Os elencos atuais dos clubes brasileiros.', tone: 'from-[#0f8a43] to-[#0a5c2d] text-white' },
   { id: 'europa', name: 'Futebol Europeu', desc: 'Os craques em atividade nas grandes ligas da Europa.', tone: 'from-[#1d3fd8] to-[#0b1a7a] text-white' },
   { id: 'lendas', name: 'Os Maiores', desc: 'Lendas de todas as épocas, no auge.', tone: 'from-[#f3d27a] to-[#a8780f] text-[#1a1200]' },
   { id: 'selecoes', name: 'Seleções', desc: 'Os melhores jogadores de seleção em atividade.', tone: 'from-[#c8174f] to-[#7a0b2c] text-white' },
@@ -45,8 +45,12 @@ export function poolPlayers(db: DB, id: PoolId): Player[] {
   if (id === 'lendas') list = db.famous.slice(0, 280);
   else if (id === 'selecoes') list = db.famous.filter((p) => p.active && p.national && (p.national.apps ?? 0) >= 5).slice(0, 320);
   else if (id === 'europa') list = db.famous.filter((p) => p.active && EUROPE_LEAGUES.test(club(p)?.league ?? '')).slice(0, 340);
-  else if (id === 'brasil') list = db.famous.filter((p) => p.active && (club(p)?.country === 'Brasil' || p.nationality === 'Brasil'));
-  else list = db.famous.filter((p) => p.active && (AMERICAS.has(club(p)?.country ?? '') || (club(p)?.league ?? '').includes('Major League')));
+  else if (id === 'brasil') {
+    const here = db.famous.filter((p) => p.active && club(p)?.country === 'Brasil');
+    // com elencos do Brasil suficientes, a liga é só de quem joga aqui; senão completa com brasileiros lá fora
+    list = here.length >= 250 ? here.slice(0, 400) : db.famous.filter((p) => p.active && (club(p)?.country === 'Brasil' || p.nationality === 'Brasil'));
+  }
+  else list = db.famous.filter((p) => p.active && (AMERICAS.has(club(p)?.country ?? '') || (club(p)?.league ?? '').includes('Major League'))).slice(0, 400);
   return list;
 }
 
