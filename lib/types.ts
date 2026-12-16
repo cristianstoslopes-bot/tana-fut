@@ -51,6 +51,8 @@ export interface Club {
   league?: string;
   stadium?: string;
   founded?: number;
+  /** Cores oficiais em hexadecimal (Wikidata P6364). */
+  colors?: string[];
   players: string[];
 }
 

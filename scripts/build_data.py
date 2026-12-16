@@ -1,6 +1,6 @@
 """Gera public/data/players.json a partir do raw.json extraído da Wikidata (CC0).
 Uso: python3 scripts/build_data.py saida.json credits.json clubmeta.json raw1.json [raw2.json ...]"""
-import json, re, sys, datetime, collections, os
+import json, os, re, sys, datetime, collections
 out_path = sys.argv[1]
 credits = json.load(open(sys.argv[2])) if os.path.exists(sys.argv[2]) else {}
 cmeta = json.load(open(sys.argv[3])) if os.path.exists(sys.argv[3]) else {}
@@ -198,6 +198,16 @@ for k, b in base.items():
 if cmeta:
     for cid, m in cmeta.items():
         if cid in clubs: clubs[cid].update({x: y for x, y in m.items() if y is not None})
+# Cores oficiais (Wikidata P6364 → P465), usadas para desenhar a camisa do clube.
+_cc = os.environ.get('CLUB_COLORS')
+if _cc and os.path.exists(_cc):
+    for cid, hexes in json.load(open(_cc)).items():
+        if cid in clubs:
+            seen = []
+            for h in hexes:
+                h = '#' + h.strip('#').upper()
+                if len(h) == 7 and h not in seen: seen.append(h)
+            if seen: clubs[cid]['colors'] = seen[:3]
 clist = sorted(clubs.values(), key=lambda c: -len(c['players']))
 players.sort(key=lambda p: -p['fame'])
 json.dump({'generatedAt': datetime.date.today().isoformat(), 'source': 'Wikidata (CC0) e Wikimedia Commons (licenças por foto)',

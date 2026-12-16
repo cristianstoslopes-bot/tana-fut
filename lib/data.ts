@@ -43,6 +43,11 @@ export function saveOverrides(o: Overrides) {
 }
 
 let cache: DB | null = null;
+/** Cores por clube, preenchidas ao carregar o banco (usadas pela camisa desenhada). */
+const colorMap = new Map<string, string[]>();
+export function clubColors(id?: string): string[] | undefined {
+  return id ? colorMap.get(id) : undefined;
+}
 let promise: Promise<DB> | null = null;
 
 function build(ds: Dataset): DB {
@@ -56,6 +61,7 @@ function build(ds: Dataset): DB {
   }
   const byId = new Map(players.map((p) => [p.id, p]));
   const clubById = new Map(ds.clubs.map((c) => [c.id, c]));
+  for (const c of ds.clubs) if (c.colors) colorMap.set(c.id, c.colors);
   const famous = [...players].sort((a, b) => b.fame - a.fame);
   return { players, clubs: ds.clubs, byId, clubById, famous, generatedAt: ds.generatedAt, source: ds.source };
 }

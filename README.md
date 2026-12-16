@@ -1,6 +1,6 @@
 # TANA FUT
 
-Plataforma de jogos e quizzes de futebol em português: 26 jogos solo e em grupo, 3 modos multiplayer com sala privada, desafio diário, ranking, perfil com XP e medalhas, bibliotecas de jogadores e clubes, e painel admin.
+Plataforma de jogos e quizzes de futebol em português: 26 jogos solo e em grupo, Leilão TANA (R$ 100 por técnico, até 16, com campeonato simulado), 3 modos multiplayer com sala privada, desafio diário, ranking, perfil com XP e medalhas, bibliotecas de jogadores e clubes, e painel admin.
 
 Next.js 16 (App Router) + React 19 + TypeScript + Tailwind 4. Supabase é opcional: ranking global, salas entre aparelhos e denúncias online.
 
@@ -80,3 +80,21 @@ supabase/schema.sql  tabelas e políticas RLS
 - No multiplayer, o anfitrião é quem controla a partida. Se ele sair, a sala acaba.
 - Sem servidor de jogo, o anfitrião sabe as respostas antes dos outros. Isso basta para jogar entre amigos, mas não serve para competição com prêmio.
 - Índice TANA (força no draft) vem da relevância na Wikipédia e dos prêmios. Não é nota oficial.
+
+## Leilão TANA (/leilao)
+
+- Salas de 2 a 16 técnicos, com bots; R$ 100 por técnico, 10 s por lance (cada lance zera o relógio).
+- Ligas: Brasileirão, Futebol Europeu, Os Maiores, Seleções, Américas (montadas a partir do banco).
+- Time de 5 ou 11 com vagas por posição; campeonato em pontos corridos, mata-mata ou os dois (4 melhores vão à semifinal).
+- Partidas simuladas pela força (Índice TANA), química e postura escolhida a cada rodada.
+- "Salas abertas agora" usa um canal do Supabase Realtime; sem Supabase, só funciona entre abas do mesmo navegador.
+
+## Imagens
+
+- Fotos de jogadores: só da Wikimedia Commons com licença livre, com autor e licença no perfil.
+- Quem não tem foto livre aparece com uma camisa desenhada nas cores oficiais do clube (Wikidata P6364). Fotos oficiais dos clubes não são usadas: têm direitos autorais.
+- Bandeiras: pacote flag-icons (licença MIT), em `public/img/flags`.
+
+## Publicidade
+
+Espaços "Anuncie aqui" levam a `/anuncie`. Defina `NEXT_PUBLIC_ADS_CONTACT` (e-mail ou link de WhatsApp) na Vercel para mostrar o botão de contato.

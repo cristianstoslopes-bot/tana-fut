@@ -2,7 +2,7 @@ import Link from 'next/link';
 import type { GameInfo } from '@/lib/games';
 
 export default function GameCard({ g, done, href }: { g: GameInfo; done?: number; href?: string }) {
-  const to = href || (g.category === 'Multiplayer' ? `/multiplayer?modo=${g.slug}` : `/jogos/${g.slug}`);
+  const to = href || (g.slug === 'leilao' ? '/leilao' : g.category === 'Multiplayer' ? `/multiplayer?modo=${g.slug}` : `/jogos/${g.slug}`);
   return (
     <Link href={to} className="card group relative flex min-h-44 flex-col overflow-hidden p-4 transition hover:-translate-y-0.5 hover:border-neon focus-visible:border-neon">
       <span aria-hidden className="h-display pointer-events-none absolute -right-2 -top-4 text-[92px] leading-none opacity-10 transition group-hover:opacity-25" style={{ color: g.accent }}>

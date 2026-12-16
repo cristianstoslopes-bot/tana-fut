@@ -4,6 +4,7 @@ import { useMemo, useState } from 'react';
 import type { GameProps } from './types';
 import { candidates, makeGrid } from '@/lib/criteria';
 import type { Player } from '@/lib/types';
+import CriterionBadge from '../CriterionBadge';
 import PlayerSearch from '../PlayerSearch';
 import { HUD } from '../kit';
 
@@ -64,10 +65,10 @@ export default function JogoDaVelha({ db, rng, onFinish }: GameProps) {
       <HUD items={[{ label: 'Vez de', value: `${turn ? 'O' : 'X'} · ${names[turn]}`, tone: turn ? 'gold' : 'neon' }, { label: 'Casas', value: `${cells.filter(Boolean).length}/9` }]} />
       <div className="grid grid-cols-4 gap-1.5">
         <div />
-        {g.cols.map((c) => <div key={c.key} className="flex min-h-14 flex-col items-center justify-center rounded-xl border border-line bg-turf p-1 text-center"><span className="text-[10px] text-mute">{c.small}</span><b className="text-xs leading-tight sm:text-sm">{c.label}</b></div>)}
+        {g.cols.map((c) => <div key={c.key} className="rounded-xl border border-line bg-turf"><CriterionBadge c={c} /></div>)}
         {g.rows.map((r, ri) => (
           <div key={r.key} className="contents">
-            <div className="flex flex-col items-center justify-center rounded-xl border border-line bg-turf p-1 text-center"><span className="text-[10px] text-mute">{r.small}</span><b className="text-xs leading-tight sm:text-sm">{r.label}</b></div>
+            <div className="rounded-xl border border-line bg-turf"><CriterionBadge c={r} /></div>
             {g.cols.map((c, ci) => {
               const k = ri * 3 + ci, x = cells[k];
               const win = w?.includes(k);

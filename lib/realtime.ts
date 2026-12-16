@@ -49,3 +49,26 @@ export function markHost(code: string) {
 export function isHost(code: string) {
   try { return sessionStorage.getItem('tanafut_host_' + code) === '1'; } catch { return false; }
 }
+
+/* ---------- Vitrine de salas abertas (só com Supabase) ---------- */
+export interface OpenRoom {
+  code: string;
+  host: string;
+  pool: string;
+  desc: string;
+  n: number;
+  max: number;
+  at: number;
+}
+
+/** Canal onde os anfitriões de salas públicas anunciam a sala a cada poucos segundos. */
+export function lobbyChannel(onRoom?: (r: OpenRoom) => void): { announce: (r: Omit<OpenRoom, 'at'>) => void; close: () => void } | null {
+  const s = supabase();
+  if (!s) return null;
+  const ch = s.channel('tanafut:vitrine-leilao', { config: { broadcast: { self: false, ack: false } } });
+  ch.on('broadcast', { event: 'room' }, ({ payload }) => onRoom?.({ ...(payload as OpenRoom), at: Date.now() })).subscribe();
+  return {
+    announce: (r) => void ch.send({ type: 'broadcast', event: 'room', payload: r }),
+    close: () => void s.removeChannel(ch),
+  };
+}

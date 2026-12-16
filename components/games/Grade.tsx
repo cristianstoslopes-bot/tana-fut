@@ -1,42 +1,64 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import type { GameProps } from './types';
 import { candidates, makeGrid, rarityPoints } from '@/lib/criteria';
 import type { Player } from '@/lib/types';
 import PlayerSearch from '../PlayerSearch';
 import PlayerPhoto from '../PlayerPhoto';
-import { HUD } from '../kit';
+import CriterionBadge from '../CriterionBadge';
+import Shirt from '../Shirt';
+import { useCountdown } from '../kit';
 
-const TRIES = 9;
+const TIME = 180;
+
+function mmss(s: number) {
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+}
 
 export default function Grade({ db, rng, onFinish }: GameProps) {
-  const g = useMemo(() => makeGrid(db, rng, 3), [db, rng]);
+  const [g] = useState(() => makeGrid(db, rng, 3));
   const [cells, setCells] = useState<(Player | null)[]>(Array(9).fill(null));
   const [pts, setPts] = useState<number[]>(Array(9).fill(0));
   const [sel, setSel] = useState<number | null>(null);
-  const [tries, setTries] = useState(TRIES);
-  const [msg, setMsg] = useState('Escolha uma casa.');
+  const [guesses, setGuesses] = useState(0);
+  const [msg, setMsg] = useState('Clique numa casa e digite um jogador que cumpra a linha e a coluna.');
   const [over, setOver] = useState(false);
 
-  const end = (c: (Player | null)[], p: number[]) => {
+  const end = (c: (Player | null)[], p: number[], why: string, rem = 0) => {
+    if (over) return;
     setOver(true);
+    setSel(null);
     const n = c.filter(Boolean).length;
     const lines = c.map((x, i) => {
-      if (x) return `${g.rows[Math.floor(i / 3)].label} × ${g.cols[i % 3].label}: ${x.name} (+${p[i]})`;
-      const ex = candidates(db, g.rows[Math.floor(i / 3)], g.cols[i % 3]).sort((a, b) => a.fame - b.fame).slice(0, 3).map((y) => y.name).join(', ');
-      return `${g.rows[Math.floor(i / 3)].label} × ${g.cols[i % 3].label}: vazio (ex.: ${ex})`;
+      const r = g.rows[Math.floor(i / 3)], col = g.cols[i % 3];
+      if (x) return `${r.label} × ${col.label}: ${x.name} (+${p[i]})`;
+      const ex = candidates(db, r, col).sort((a, b) => b.fame - a.fame).slice(0, 3).map((y) => y.name).join(', ');
+      return `${r.label} × ${col.label}: vazio (dava: ${ex})`;
     });
-    setTimeout(() => onFinish({ score: p.reduce((a, b) => a + b, 0) + (n === 9 ? 150 : 0), correct: n, total: 9, won: n === 9, summary: n === 9 ? 'Grade completa!' : `Você preencheu ${n} de 9 casas.`, lines }), 1200);
+    setMsg(why);
+    setTimeout(
+      () =>
+        onFinish({
+          score: p.reduce((a, b) => a + b, 0) + (n === 9 ? 150 : 0) + (n === 9 ? rem : 0),
+          correct: n,
+          total: 9,
+          won: n === 9,
+          summary: n === 9 ? `Grade completa com ${mmss(rem)} sobrando!` : `${why} Você preencheu ${n} de 9 casas.`,
+          lines,
+        }),
+      1400,
+    );
   };
+
+  const left = useCountdown(TIME, !over, () => end(cells, pts, 'Acabou o tempo.'), 'grade');
 
   const answer = (p: Player | null, raw: string) => {
     if (sel === null || over) return;
-    if (!p) return setMsg(`Não encontrei "${raw}". Escolha uma sugestão (não gasta tentativa).`);
-    if (cells.some((c) => c?.id === p.id)) return setMsg(`${p.name} já está na grade (não gasta tentativa).`);
+    if (!p) return setMsg(`Não encontrei "${raw}". Escolha uma das sugestões.`);
+    if (cells.some((c) => c?.id === p.id)) return setMsg(`${p.name} já está na grade.`);
     const r = g.rows[Math.floor(sel / 3)], c = g.cols[sel % 3];
-    const t = tries - 1;
-    setTries(t);
+    setGuesses((x) => x + 1);
     if (r.test(p) && c.test(p)) {
       const nc = [...cells];
       nc[sel] = p;
@@ -44,46 +66,106 @@ export default function Grade({ db, rng, onFinish }: GameProps) {
       np[sel] = rarityPoints(p, candidates(db, r, c));
       setCells(nc);
       setPts(np);
-      setMsg(`${p.name} serve! +${np[sel]} (raridade).`);
-      setSel(null);
-      if (nc.every(Boolean) || t <= 0) end(nc, np);
+      setMsg(`${p.name} serve! +${np[sel]} pela raridade.`);
+      const next = nc.findIndex((x) => !x);
+      setSel(next >= 0 ? next : null);
+      if (nc.every(Boolean)) end(nc, np, 'Grade completa!', left);
     } else {
       const fails = [r, c].filter((x) => !x.test(p)).map((x) => `${x.small.toLowerCase()} ${x.label}`);
       setMsg(`${p.name} não cumpre: ${fails.join(' e ')}.`);
-      if (t <= 0) end(cells, pts);
     }
   };
 
-  const head = (c: (typeof g.rows)[number]) => (
-    <div className="flex min-h-16 flex-col items-center justify-center rounded-xl border border-line bg-turf p-1 text-center">
-      <span className="text-[10px] font-bold text-mute sm:text-xs">{c.small}</span>
-      <b className="text-xs leading-tight sm:text-sm">{c.label}</b>
-    </div>
+  const filled = cells.filter(Boolean).length;
+  const pct = Math.round((filled / 9) * 100);
+  const stat = (v: React.ReactNode, l: string) => (
+    <span className="border-r border-white/15 px-2 py-1 last:border-0">
+      <b className="text-sm">{v}</b> <span className="text-[11px] uppercase">{l}</span>
+    </span>
   );
 
   return (
-    <div className="mx-auto max-w-2xl space-y-4">
-      <HUD items={[{ label: 'Tentativas', value: tries, tone: tries <= 2 ? 'bad' : 'neon' }, { label: 'Casas', value: `${cells.filter(Boolean).length}/9` }, { label: 'Raridade', value: pts.reduce((a, b) => a + b, 0), tone: 'gold' }]} />
-      <div className="grid grid-cols-4 gap-1.5 sm:gap-2">
-        <div className="h-display grid place-items-center text-xl text-neon">#</div>
-        {g.cols.map((c) => <div key={c.key}>{head(c)}</div>)}
-        {g.rows.map((r, ri) => (
-          <div key={r.key} className="contents">
-            {head(r)}
-            {g.cols.map((c, ci) => {
-              const i = ri * 3 + ci, p = cells[i];
-              return (
-                <button key={c.key} disabled={!!p || over} onClick={() => { setSel(i); setMsg(`${r.small} ${r.label} + ${c.small.toLowerCase()} ${c.label}`); }} className={`flex aspect-square flex-col items-center justify-center gap-1 rounded-xl border p-1 transition ${p ? 'border-neon bg-neon/15' : sel === i ? 'border-gold bg-gold/10 ring-2 ring-gold' : 'border-line bg-panel hover:border-neon'}`}>
-                  {p ? (<><PlayerPhoto p={p} size={48} rounded="rounded-full" /><span className="line-clamp-2 text-[11px] font-bold leading-tight">{p.name}</span><span className="text-[10px] text-gold">+{pts[i]}</span></>) : <span className="text-2xl text-dim">+</span>}
-                </button>
-              );
-            })}
-          </div>
-        ))}
+    <div className="mx-auto max-w-xl space-y-3">
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <span className={`h-display rounded-lg px-3 py-1 text-2xl ${left <= 30 ? 'bg-bad text-white' : 'bg-neon text-[#04140b]'}`} role="timer" aria-label={`${left} segundos`}>
+          {mmss(left)}
+        </span>
+        <span className="flex rounded-lg bg-[#3b2bd1] font-bold text-white">
+          {stat(9, 'casas')}
+          {stat(filled, 'cheias')}
+          {stat(guesses, 'chutes')}
+          {stat(pct + '%', '')}
+        </span>
       </div>
-      <p className="text-center text-sm text-mute" aria-live="polite">{msg}</p>
-      {!over && <PlayerSearch db={db} onSubmit={answer} disabled={sel === null} resetKey={sel} placeholder={sel === null ? 'Escolha uma casa primeiro' : 'Digite o jogador'} />}
-      {!over && <button className="btn-ghost w-full" onClick={() => end(cells, pts)}>Encerrar grade</button>}
+      {!over && (
+        <div className="flex gap-2">
+          <div className="min-w-0 flex-1">
+            <PlayerSearch db={db} onSubmit={answer} disabled={sel === null} resetKey={`${sel}-${filled}`} placeholder={sel === null ? 'Clique numa casa primeiro' : 'Buscar jogador…'} />
+          </div>
+          <button className="btn rounded-xl bg-gold px-4 font-extrabold text-[#1a1300]" onClick={() => end(cells, pts, 'Você desistiu.')}>
+            Desistir
+          </button>
+        </div>
+      )}
+      <div className="overflow-hidden rounded-2xl border-4 border-turf bg-[#1f7a3d]">
+        <div className="grid grid-cols-4">
+          <div className="grid place-items-center bg-[#3b2bd1] p-2 text-center">
+            <span className="h-display text-lg leading-none text-white">
+              TANA
+              <br />
+              <span className="text-neon">GRADE</span>
+            </span>
+          </div>
+          {g.cols.map((c) => (
+            <div key={c.key} className="bg-[#1b6b35]">
+              <CriterionBadge c={c} />
+            </div>
+          ))}
+          {g.rows.map((r, ri) => (
+            <div key={r.key} className="contents">
+              <div className="bg-[#1b6b35]">
+                <CriterionBadge c={r} />
+              </div>
+              {g.cols.map((c, ci) => {
+                const i = ri * 3 + ci,
+                  p = cells[i];
+                const on = sel === i;
+                return (
+                  <button
+                    key={c.key}
+                    disabled={!!p || over}
+                    aria-label={p ? `${p.name}` : `Casa ${r.label} e ${c.label}`}
+                    onClick={() => {
+                      setSel(i);
+                      setMsg(`${r.small} ${r.label} + ${c.small.toLowerCase()} ${c.label}`);
+                    }}
+                    className={`relative flex aspect-square flex-col items-center justify-center gap-1 border border-black/10 p-1 transition ${p ? 'bg-[#2fb35a]' : on ? 'bg-[#45c86d] ring-4 ring-inset ring-gold' : 'bg-[#2a9c4f] hover:bg-[#34ad5a]'}`}
+                  >
+                    {p ? (
+                      <>
+                        <PlayerPhoto p={p} size={56} rounded="rounded-full" className="ring-2 ring-white" />
+                        <span className="line-clamp-2 text-[11px] font-extrabold uppercase leading-tight text-white drop-shadow">{p.name}</span>
+                        <span className="absolute right-1 top-1 rounded bg-black/40 px-1 text-[10px] font-bold text-gold">+{pts[i]}</span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="relative opacity-40">
+                          <Shirt size={58} colors={['#1d6f37']} />
+                          <span className="absolute inset-0 grid place-items-center pb-1 text-2xl font-black text-white/70">+</span>
+                        </span>
+                        <span className="h-display text-[11px] uppercase text-white/45">Achar jogador</span>
+                      </>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          ))}
+        </div>
+      </div>
+      <p className="text-center text-sm text-mute" aria-live="polite">
+        {msg}
+      </p>
     </div>
   );
 }
