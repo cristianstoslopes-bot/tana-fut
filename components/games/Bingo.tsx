@@ -11,26 +11,32 @@ import { HUD } from '../kit';
 const MAX_DRAWS = 40;
 
 export default function Bingo({ db, rng, onFinish }: GameProps) {
+  // Modo fácil: só jogadores bem conhecidos e casas que muitos deles cumprem (clubes grandes, seleções comuns).
+  const deck = useMemo(() => db.famous.filter((p) => p.photo).slice(0, 350), [db]);
   const cells = useMemo(() => {
-    const pool = shuffle(allCriteria(db, 15), rng);
-    const out = [];
-    const perType: Record<string, number> = {};
-    for (const c of pool) {
-      if ((perType[c.type] || 0) >= (c.type === 'clube' ? 7 : 4)) continue;
-      perType[c.type] = (perType[c.type] || 0) + 1;
-      out.push(c);
-      if (out.length === 16) break;
+    const scored = allCriteria(db, 15).map((c) => ({ c, k: deck.filter(c.test).length }));
+    const LIMIT: Record<string, number> = { clube: 7, selecao: 4, posicao: 2, decada: 2, premio: 1 };
+    for (const min of [25, 18, 12, 6]) {
+      const pool = shuffle(scored.filter((x) => x.k >= min && (x.c.type !== 'premio' || x.k >= 30)), rng);
+      const out = [];
+      const perType: Record<string, number> = {};
+      for (const { c } of pool) {
+        if ((perType[c.type] || 0) >= LIMIT[c.type]) continue;
+        perType[c.type] = (perType[c.type] || 0) + 1;
+        out.push(c);
+        if (out.length === 16) break;
+      }
+      if (out.length === 16) return out;
     }
-    return out;
-  }, [db, rng]);
-  const deck = useMemo(() => db.famous.slice(0, 900), [db]);
+    return shuffle(allCriteria(db, 15), rng).slice(0, 16);
+  }, [db, rng, deck]);
   const [filled, setFilled] = useState<(Player | null)[]>(() => Array(16).fill(null));
   const [used, setUsed] = useState<Set<string>>(new Set());
   const draw = (f = filled, u = used): Player => {
     const open = cells.filter((_, i) => !f[i]);
     const fresh = deck.filter((p) => !u.has(p.id));
     const fitting = fresh.filter((p) => open.some((c) => c.test(p)));
-    return rng() < 0.75 && fitting.length ? pick(fitting, rng) : pick(fresh, rng);
+    return rng() < 0.9 && fitting.length ? pick(fitting, rng) : pick(fresh, rng);
   };
   const [cur, setCur] = useState<Player>(() => draw());
   const [draws, setDraws] = useState(1);
