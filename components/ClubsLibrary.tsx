@@ -8,13 +8,25 @@ import type { Club } from '@/lib/types';
 import { Loading } from './kit';
 import Shirt from './Shirt';
 
-export function Crest({ c, size = 48 }: { c: Club; size?: number }) {
+/** Escudo sobre fundo branco (estilo logopack). Sem escudo de licença livre: camisa nas cores do clube. */
+export function Crest({ c, size = 48, className = '' }: { c: Club; size?: number; className?: string }) {
+  const box = { width: size, height: size };
+  const wrap = `grid shrink-0 place-items-center rounded-lg bg-white ring-1 ring-black/10 ${className}`;
   if (c.crest)
-    // eslint-disable-next-line @next/next/no-img-element
-    return <img src={c.crest} alt={`Escudo do ${c.name}`} width={size} height={size} loading="lazy" className="shrink-0 object-contain" style={{ width: size, height: size }} />;
-  if (c.colors) return <Shirt colors={c.colors} size={size} title={`Camisa nas cores do ${c.name}`} />;
+    return (
+      <span className={wrap} style={box}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={c.crest} alt={`Escudo do ${c.name}`} loading="lazy" className="object-contain" style={{ width: size * 0.84, height: size * 0.84 }} />
+      </span>
+    );
+  if (c.colors)
+    return (
+      <span className={wrap} style={box}>
+        <Shirt colors={c.colors} size={size * 0.84} title={`Camisa nas cores do ${c.name}`} />
+      </span>
+    );
   return (
-    <span className="grid shrink-0 place-items-center rounded-full border-2 border-line bg-panel2 font-extrabold text-mute" style={{ width: size, height: size, fontSize: size * 0.3 }} aria-hidden>
+    <span className={`${wrap} font-extrabold text-[#334]`} style={{ ...box, fontSize: size * 0.3 }} aria-hidden>
       {c.name.replace(/[^A-Za-zÀ-ú ]/g, '').split(' ').filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase()}
     </span>
   );

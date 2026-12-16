@@ -4,6 +4,7 @@ export interface Credit {
   author: string;
   license: string;
   source: string; // página do arquivo na Wikimedia Commons
+  edit?: string; // alteração feita (ex.: fundo removido)
 }
 
 export interface Stint {
@@ -29,6 +30,8 @@ export interface Player {
   death?: string;
   pos: Pos;
   posDetail?: string;
+  /** Posições em inglês, como na Wikidata (P413). */
+  posList?: string[];
   height?: number; // cm
   foot?: string;
   club?: string; // clube atual ou último conhecido

@@ -93,6 +93,8 @@ supabase/schema.sql  tabelas e políticas RLS
 
 - Fotos de jogadores: só da Wikimedia Commons com licença livre, com autor e licença no perfil.
 - Quem não tem foto livre aparece com uma camisa desenhada nas cores oficiais do clube (Wikidata P6364). Fotos oficiais dos clubes não são usadas: têm direitos autorais.
+- Fotos com fundo branco (`public/img/pf`): recorte automático (rembg) das fotos livres da Commons. As licenças livres permitem obra derivada; o perfil do jogador avisa “Fundo removido pelo TANA FUT”. Facepacks do Football Manager e fotos da CBF ou dos clubes não são usados: têm direitos autorais.
+- Escudos (`public/img/c`): só os que a Commons publica com licença livre, sempre sobre fundo branco. Clube sem escudo livre aparece com a camisa nas cores dele.
 - Bandeiras: pacote flag-icons (licença MIT), em `public/img/flags`.
 
 ## Publicidade

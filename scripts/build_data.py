@@ -185,7 +185,9 @@ for k, b in base.items():
     if national and national.get('apps'): bio += f". Pela seleção: {national['apps']} jogos e {national.get('goals') or 0} gols"
     bio += '.' + (' Em atividade.' if active else '')
     p = {'id': k, 'name': name, 'fullName': b['full'] if b['full'] and b['full'] != name else None, 'aliases': sorted(aliases),
-         'photo': f'/img/p/{k}.jpg' if cr else None, 'credit': cr and {x: cr[x] for x in ('author','license','source')},
+         'photo': (f'/img/pf/{k}.jpg' if os.path.exists(os.path.join(os.path.dirname(out_path), '..', 'img', 'pf', k + '.jpg')) else f'/img/p/{k}.jpg') if cr else None,
+         'credit': cr and {**{x: cr[x] for x in ('author','license','source')}, **({'edit': 'Fundo removido pelo TANA FUT'} if os.path.exists(os.path.join(os.path.dirname(out_path), '..', 'img', 'pf', k + '.jpg')) else {})},
+         'posList': b['pos'][:4] or None,
          'nationality': nat, 'region': region, 'birth': birth, 'death': death, 'pos': pos, 'posDetail': (b['pos'] or [None])[0],
          'height': h, 'foot': b['foot'], 'club': cur['club'], 'clubId': cur['clubId'], 'active': active, 'clubs': uniq,
          'national': national, 'number': cur.get('num'), 'awards': awards, 'fame': b['sl'], 'bio': bio}

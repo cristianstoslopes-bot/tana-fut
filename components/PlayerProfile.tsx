@@ -34,7 +34,7 @@ export default function PlayerProfile({ id }: { id: string }) {
           <PlayerPhoto p={p} size={220} rounded="rounded-2xl" />
           {p.credit ? (
             <p className="max-w-[220px] text-center text-[11px] text-dim">
-              Foto: {p.credit.author} · {p.credit.license} · <a className="underline" href={p.credit.source} target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>
+              Foto: {p.credit.author} · {p.credit.license}{p.credit.edit ? ` · ${p.credit.edit}` : ""} · <a className="underline" href={p.credit.source} target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>
             </p>
           ) : <p className="max-w-[220px] text-center text-[11px] text-dim">Sem foto de licença livre disponível.</p>}
         </div>

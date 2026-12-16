@@ -17,7 +17,7 @@ export default function PlayerPhoto({ p, size = 64, blur = 0, className = '', ro
       );
     const cid = p.clubId ?? p.clubs[p.clubs.length - 1]?.clubId;
     return (
-      <span style={style} className={`grid shrink-0 place-items-center bg-panel2 ${rounded} ${className}`} title={`${p.name} (sem foto com licença livre; camisa nas cores do ${p.club ?? 'clube'})`}>
+      <span style={style} className={`grid shrink-0 place-items-center bg-white ${rounded} ${className}`} title={`${p.name} (sem foto com licença livre; camisa nas cores do ${p.club ?? 'clube'})`}>
         <Shirt size={size * 0.86} colors={clubColors(cid)} label={p.number ?? initials(p.name)} title={`Camisa do ${p.club ?? 'clube'} de ${p.name}`} />
       </span>
     );
@@ -33,7 +33,7 @@ export default function PlayerPhoto({ p, size = 64, blur = 0, className = '', ro
       decoding="async"
       onError={() => setErr(true)}
       style={{ ...style, filter: blur ? `blur(${blur}px)` : undefined, transition: 'filter .9s linear' }}
-      className={`shrink-0 bg-panel2 object-cover object-top ${rounded} ${className}`}
+      className={`shrink-0 bg-white object-cover object-top ${rounded} ${className}`}
     />
   );
 }

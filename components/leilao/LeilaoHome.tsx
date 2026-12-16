@@ -9,6 +9,7 @@ import { remoteEnabled } from '@/lib/remote';
 import { setNick, useMounted, useProfile } from '@/lib/profile';
 import PlayerPhoto from '../PlayerPhoto';
 import AdSlot from '../AdSlot';
+import ComoJogar from './ComoJogar';
 
 export default function LeilaoHome() {
   const router = useRouter();
@@ -139,6 +140,8 @@ export default function LeilaoHome() {
         )}
       </section>
 
+      <ComoJogar open />
+
       <AdSlot format="banner" />
 
       <section className="grid gap-8 md:grid-cols-2">
@@ -146,7 +149,7 @@ export default function LeilaoHome() {
           <h2 className="h-display text-3xl text-ink">Leilão de futebol para jogar com a galera</h2>
           <p>
             Cada técnico começa com <b className="text-ink">R$ 100</b>. Os jogadores vão a leilão um por um, ao vivo, com dez segundos no relógio: quem dá o maior lance leva. Fechados os elencos, começa o campeonato simulado,
-            com a postura do time na sua mão.
+            com formação, postura e estilo do time na sua mão.
           </p>
           <p>Funciona no celular e no computador, em salas de 2 a 16 técnicos. Crie a sala, mande o link e comece. Se a galera não apareceu, complete com bots.</p>
           <div className="grid grid-cols-2 gap-2 text-sm">
@@ -154,7 +157,7 @@ export default function LeilaoHome() {
               ['R$ 100', 'por técnico; o que sobra não vale nada'],
               ['5 ou 11', 'jogadores em campo'],
               ['3 formatos', 'pontos corridos, mata-mata ou os dois'],
-              ['10 segundos', 'por lance; cada lance zera o relógio'],
+              ['10 segundos', 'por jogador; cada lance garante 3 s'],
             ].map(([a, b]) => (
               <div key={a} className="card p-3">
                 <b className="text-neon">{a}</b>
@@ -169,7 +172,7 @@ export default function LeilaoHome() {
             ['Precisa de cadastro?', 'Não. Escolha um nome de técnico e jogue no navegador.'],
             ['Quantas pessoas podem jogar?', 'De 2 a 16 técnicos por sala, contando bots.'],
             ['E se eu ficar sem dinheiro?', 'Você sempre precisa guardar R$ 1 por vaga que falta. Vaga que sobrar no fim é completada de graça com quem não foi vendido.'],
-            ['Como funciona o campeonato?', 'O dono da sala escolhe pontos corridos, mata-mata ou os dois (os 4 primeiros vão para semifinal e final). Empate no mata-mata vai para os pênaltis. A força do time vem do Índice TANA dos jogadores, da química (mesma seleção ou clube) e da postura escolhida.'],
+            ['Como funciona o campeonato?', 'O líder escolhe pontos corridos, mata-mata ou os dois. Os jogos da rodada são ao mesmo tempo, minuto a minuto, e você muda a tática durante a partida. Empate no mata-mata vai para os pênaltis. A força do time vem da nota dos jogadores, de cada um jogar na sua posição, da química (mesma seleção ou clube), da postura e do estilo.'],
             ['O Índice TANA é a nota oficial?', 'Não. É um índice do jogo, calculado pela fama (artigos na Wikipédia) e pelos prêmios de cada jogador.'],
           ].map(([q, a]) => (
             <details key={q} className="card p-4">

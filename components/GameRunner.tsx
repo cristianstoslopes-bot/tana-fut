@@ -75,12 +75,15 @@ export default function GameRunner({ slug, daily: dailyRequested, challenge }: {
       {phase === 'intro' && (
         <div className="grid gap-4 md:grid-cols-[1.2fr_1fr]">
           <section className="card anim-rise p-6">
-            <h2 className="h-display mb-3 text-3xl">Como jogar</h2>
-            <ul className="list-disc space-y-2 pl-5 text-[15px] text-[#d4e2d9]">
-              {game.rules.map((r) => (
-                <li key={r}>{r}</li>
+            <h2 className="h-display mb-3 text-3xl">Como jogar: passo a passo</h2>
+            <ol className="space-y-2.5 text-[15px] text-[#d4e2d9]">
+              {game.rules.map((r, i) => (
+                <li key={r} className="flex gap-3">
+                  <span className="h-display grid size-7 shrink-0 place-items-center rounded-md bg-neon text-lg text-black">{i + 1}</span>
+                  <span>{r}</span>
+                </li>
               ))}
-            </ul>
+            </ol>
           </section>
           <section className="card anim-rise flex flex-col gap-3 p-6">
             <h2 className="h-display text-3xl">Escolha o modo</h2>
