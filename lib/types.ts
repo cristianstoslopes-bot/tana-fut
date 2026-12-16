@@ -42,6 +42,8 @@ export interface Player {
   number?: number;
   awards: string[];
   fame: number; // número de artigos da Wikipédia (sitelinks)
+  /** Está na lista atual da Série A/B (modo Brasileirão do leilão). */
+  brLeague?: boolean;
   bio: string;
 }
 

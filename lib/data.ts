@@ -179,7 +179,7 @@ export function birthYear(p: Player): number | undefined {
 /** Índice TANA: 60–99, baseado em fama (artigos na Wikipédia) e prêmios. É um índice de jogo, não uma nota oficial. */
 export function tanaIndex(p: Player): number {
   const f = Math.log(Math.max(10, p.fame));
-  const fMin = Math.log(45),
+  const fMin = Math.log(12),
     fMax = Math.log(330);
   const base = 60 + ((f - fMin) / (fMax - fMin)) * 34;
   const bonus = Math.min(5, p.awards.length * 0.6);

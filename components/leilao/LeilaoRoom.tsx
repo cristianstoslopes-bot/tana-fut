@@ -249,6 +249,13 @@ function Inner({ code, db }: { code: string; db: DB }) {
   const [copied, setCopied] = useState(false);
   const [gone, setGone] = useState(false);
   const saved = useRef('');
+  const [hideMine, setHideMine] = useState(() => {
+    try {
+      return localStorage.getItem('tanafut_hide_stats') === '1';
+    } catch {
+      return false;
+    }
+  });
 
   /** Muda o estado no anfitrião e transmite. Se fn devolver false, nada muda. */
   const commit = useCallback((fn: (s: LState) => boolean | void) => {
@@ -435,7 +442,8 @@ function Inner({ code, db }: { code: string; db: DB }) {
       </div>
     );
 
-  const s = state;
+  // a opção "esconder notas" de cada um vale só na tela dele
+  const s = hideMine && !state.hideOverall ? { ...state, hideOverall: true } : state;
   const t = now - (host ? 0 : offset);
   const link = typeof location !== 'undefined' ? `${location.origin}/leilao/sala/${code}` : '';
   const inRoom = !!s.managers[me];
@@ -453,8 +461,22 @@ function Inner({ code, db }: { code: string; db: DB }) {
         <span className="chip">{squadSize(s.size)} em campo</span>
         <span className="chip hidden sm:inline-flex">{FORMAT_LABEL[s.format]}</span>
         <PhaseSteps phase={s.phase} />
+        <label className="ml-auto flex cursor-pointer items-center gap-1.5 text-xs font-bold text-mute" title="Só na sua tela">
+          <input
+            type="checkbox"
+            checked={hideMine || state.hideOverall}
+            disabled={state.hideOverall}
+            onChange={(e) => {
+              setHideMine(e.target.checked);
+              try {
+                localStorage.setItem('tanafut_hide_stats', e.target.checked ? '1' : '0');
+              } catch {}
+            }}
+          />
+          Esconder notas
+        </label>
         <button
-          className="btn-ghost ml-auto text-sm"
+          className="btn-ghost text-sm"
           onClick={async () => {
             try {
               await navigator.clipboard.writeText(link);
@@ -713,7 +735,18 @@ function Pitch({ db, s, id, highlight, selected, onSlot, small }: { db: DB; s: L
               const body = (
                 <>
                   {p ? (
-                    <PlayerPhoto p={p} size={size} rounded="rounded-md" className="ring-1 ring-black/30" />
+                    <span className="relative">
+                      <PlayerPhoto p={p} size={size} rounded="rounded-md" className={`ring-1 ${f < 0.9 ? 'ring-2 ring-bad' : 'ring-black/30'}`} />
+                      {f < 1 && (
+                        <span
+                          className={`absolute -right-1.5 -top-1.5 grid place-items-center rounded-full font-black leading-none shadow ${f < 0.9 ? 'bg-bad text-white' : 'bg-gold text-black'}`}
+                          style={{ width: small ? 14 : 18, height: small ? 14 : 18, fontSize: small ? 10 : 13 }}
+                          title={`Fora da posição: rende ${Math.round(f * 100)}%`}
+                        >
+                          ?
+                        </span>
+                      )}
+                    </span>
                   ) : (
                     <span className="grid place-items-center rounded-md border-2 border-dashed border-white/60 text-[10px] font-bold text-white/90" style={{ width: size, height: size }}>
                       {SLOT_SHORT[slot]}
@@ -965,7 +998,19 @@ function Auction({ db, s, me, t, send }: { db: DB; s: LState; me: string; t: num
               </span>
               {!s.hideOverall && <span className="ml-auto text-xs text-mute">média {rating(db, s, me)}</span>}
             </div>
+            <div className="flex flex-wrap items-center gap-1">
+              <span className="text-[11px] font-bold uppercase text-mute">Formação:</span>
+              {Object.keys(FORMATIONS[s.size]).map((f) => (
+                <button key={f} className={`pill !px-2 !py-0.5 text-xs ${mine.formation === f ? 'pill-on' : ''}`} disabled={s.phase === 'contagem'} onClick={() => send({ t: 'formation', v: f })} aria-pressed={mine.formation === f}>
+                  {f}
+                </button>
+              ))}
+            </div>
             <Pitch db={db} s={s} id={me} highlight={placeOpts} selected={sel} onSlot={onSlot} />
+            <p className="text-xs text-dim">
+              <span className="mr-1 inline-grid size-4 place-items-center rounded-full bg-gold text-[10px] font-black text-black">?</span>fora da posição (90%)
+              <span className="mx-1 ml-2 inline-grid size-4 place-items-center rounded-full bg-bad text-[10px] font-black text-white">?</span>posição errada (50%)
+            </p>
             <p className="text-xs text-dim">{myPlace ? 'Escolha a vaga do jogador.' : 'Toque em dois jogadores para trocar de vaga (durante o leilão, só onde eles rendem bem).'}</p>
           </div>
         )}

@@ -132,7 +132,7 @@ export interface PoolInfo {
   tone: string;
 }
 export const POOLS: PoolInfo[] = [
-  { id: 'brasil', name: 'Brasileirão', desc: 'Os elencos atuais dos clubes brasileiros.', tone: 'from-[#0f8a43] to-[#0a5c2d] text-white' },
+  { id: 'brasil', name: 'Brasileirão', desc: 'Só quem joga hoje na Série A e na Série B.', tone: 'from-[#0f8a43] to-[#0a5c2d] text-white' },
   { id: 'europa', name: 'Futebol Europeu', desc: 'Os craques em atividade nas grandes ligas da Europa.', tone: 'from-[#1d3fd8] to-[#0b1a7a] text-white' },
   { id: 'lendas', name: 'Os Maiores', desc: 'Lendas de todas as épocas, no auge.', tone: 'from-[#f3d27a] to-[#a8780f] text-[#1a1200]' },
   { id: 'selecoes', name: 'Seleções', desc: 'Os melhores jogadores de seleção em atividade.', tone: 'from-[#c8174f] to-[#7a0b2c] text-white' },
@@ -145,8 +145,9 @@ export function poolPlayers(db: DB, id: PoolId): Player[] {
   if (id === 'selecoes') return db.famous.filter((p) => p.active && p.national && (p.national.apps ?? 0) >= 5).slice(0, 400);
   if (id === 'europa') return db.famous.filter((p) => p.active && EUROPE_LEAGUES.test(club(p)?.league ?? '')).slice(0, 400);
   if (id === 'brasil') {
-    const here = db.famous.filter((p) => p.active && club(p)?.country === 'Brasil');
-    return here.length >= 250 ? here.slice(0, 450) : db.famous.filter((p) => p.active && (club(p)?.country === 'Brasil' || p.nationality === 'Brasil'));
+    // Só quem está na lista atual da Série A e B (sem aposentados, mulheres ou quem joga fora).
+    const list = db.famous.filter((p) => p.brLeague);
+    return list.length >= 100 ? list : db.famous.filter((p) => p.active && club(p)?.country === 'Brasil').slice(0, 450);
   }
   return db.famous.filter((p) => p.active && (AMERICAS.has(club(p)?.country ?? '') || (club(p)?.league ?? '').includes('Major League'))).slice(0, 450);
 }
