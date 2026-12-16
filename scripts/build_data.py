@@ -70,7 +70,7 @@ def short(name):
     if not name: return name
     if name in SHORT: return SHORT[name]
     s = name
-    for c in CUT: s = re.sub(c, '', s)
+    for c in CUT: s = re.sub(c, '', s).strip()
     s = re.sub(r'\s+', ' ', s).strip(' ,-')
     return s or name
 
