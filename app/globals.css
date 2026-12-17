@@ -37,7 +37,7 @@ body { background: var(--color-pitch); color: var(--color-ink); overflow-x: clip
 @utility btn-ghost { @apply btn bg-transparent; }
 @utility input { @apply min-h-12 rounded-xl border border-line bg-turf px-4 text-base outline-none placeholder:text-dim focus:border-neon focus:ring-2 focus:ring-neon/30; }
 @utility chip { @apply inline-flex min-h-10 items-center rounded-full border border-line bg-turf px-3.5 text-sm font-semibold transition hover:border-neon; }
-@utility chip-on { @apply chip border-neon bg-neon text-[#04140b]; }
+@utility chip-on { @apply border-neon! bg-neon! text-[#04140b]!; }
 @utility h-display { font-family: var(--font-display); @apply leading-[.95] tracking-wide uppercase; }
 @utility opt { @apply flex min-h-14 w-full items-center justify-between gap-3 rounded-xl border border-line bg-panel2 px-4 py-3 text-left font-semibold transition enabled:hover:border-neon; }
 @utility opt-ok { @apply border-neon bg-neon/15 text-neon; }

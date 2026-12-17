@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { GAMES, type GameInfo } from '@/lib/games';
+import GameSymbol from './GameSymbol';
 
 export function gameHref(g: GameInfo) {
   return g.slug === 'leilao' ? '/leilao' : g.category === 'Multiplayer' ? `/multiplayer?modo=${g.slug}` : `/jogos/${g.slug}`;
@@ -7,8 +8,8 @@ export function gameHref(g: GameInfo) {
 
 export function GameIcon({ g, size = 44 }: { g: GameInfo; size?: number }) {
   return (
-    <span className="grid shrink-0 place-items-center rounded-xl border-2 font-black" style={{ width: size, height: size, borderColor: g.accent, color: g.accent, background: g.accent + '1a', fontSize: size * (g.glyph.length > 2 ? 0.28 : 0.42) }} aria-hidden>
-      {g.glyph}
+    <span className="grid shrink-0 place-items-center rounded-xl border-2" style={{ width: size, height: size, borderColor: g.accent, color: g.accent, background: g.accent + '1a' }} aria-hidden>
+      <GameSymbol slug={g.slug} size={Math.round(size * 0.55)} />
     </span>
   );
 }

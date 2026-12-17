@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import type { GameProps } from './types';
-import { allCriteria, type Criterion } from '@/lib/criteria';
+import { easyCriteria, type Criterion } from '@/lib/criteria';
 import { sample, shuffle } from '@/lib/rng';
 import type { Player } from '@/lib/types';
 import PlayerPhoto from '../PlayerPhoto';
@@ -11,8 +11,8 @@ import { HUD } from '../kit';
 const COLORS = ['bg-neon text-[#04140b]', 'bg-gold text-[#1d1503]', 'bg-sky-400 text-[#04131d]', 'bg-violet-400 text-[#150a24]'];
 
 function build(db: GameProps['db'], rng: GameProps['rng']) {
-  const pool = allCriteria(db, 10).filter((c) => c.type !== 'posicao' && c.type !== 'decada');
-  const top = db.famous.slice(0, 900);
+  const pool = easyCriteria(db).filter((c) => c.type !== 'posicao' && c.type !== 'decada');
+  const top = db.famous.slice(0, 350);
   for (let t = 0; t < 400; t++) {
     const crit: Criterion[] = [];
     for (const c of shuffle(pool, rng)) {

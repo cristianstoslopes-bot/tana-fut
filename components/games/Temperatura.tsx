@@ -27,7 +27,7 @@ function warmth(g: Player, s: Player) {
 }
 
 export default function Temperatura({ db, rng, onFinish }: GameProps) {
-  const secret = useMemo(() => pick(db.famous.slice(0, 400), rng), [db, rng]);
+  const secret = useMemo(() => pick(db.famous.slice(0, 200), rng), [db, rng]);
   const [list, setList] = useState<{ p: Player; w: number }[]>([]);
   const [msg, setMsg] = useState('');
   const [done, setDone] = useState(false);

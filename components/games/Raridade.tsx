@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import type { GameProps } from './types';
-import { allCriteria, candidates, rarityPoints, type Criterion } from '@/lib/criteria';
+import { easyCriteria, candidates, rarityPoints, type Criterion } from '@/lib/criteria';
 import { shuffle } from '@/lib/rng';
 import PlayerSearch from '../PlayerSearch';
 import PlayerPhoto from '../PlayerPhoto';
@@ -13,7 +13,7 @@ const ROUNDS = 5;
 
 export default function Raridade({ db, rng, onFinish }: GameProps) {
   const rounds = useMemo(() => {
-    const pool = allCriteria(db, 10);
+    const pool = easyCriteria(db);
     const out: { a: Criterion; b: Criterion; answers: Player[] }[] = [];
     for (const a of shuffle(pool.filter((c) => c.type === 'clube'), rng)) {
       for (const b of shuffle(pool.filter((c) => c.type !== 'clube'), rng)) {
@@ -45,9 +45,8 @@ export default function Raridade({ db, rng, onFinish }: GameProps) {
     const pts = ok ? rarityPoints(p, r.answers) : 0;
     setScore((s) => s + pts);
     if (ok) setHits((h) => h + 1);
-    const rare = [...r.answers].sort((a, b) => a.fame - b.fame).slice(0, 3).map((x) => x.name).join(', ');
     setLog((l) => [...l, `${r.b.label} + ${r.a.label}: ${p.name} → ${ok ? pts + ' pts' : 'errou'}`]);
-    setFb({ ok, p, text: ok ? `${p.name} vale ${pts} pontos (${r.answers.length} respostas possíveis). Algumas mais raras: ${rare}.` : `${p.name} não cumpre as duas condições. Exemplos certos: ${rare}.` });
+    setFb({ ok, p, text: ok ? `Certo! ${p.name} vale ${pts} pontos.` : `${p.name} não cumpre as duas condições.` });
   };
 
   const next = () => {
@@ -59,7 +58,7 @@ export default function Raridade({ db, rng, onFinish }: GameProps) {
   if (!r) return <p className="card p-6">Não foi possível montar as categorias.</p>;
   return (
     <div className="mx-auto max-w-2xl space-y-4">
-      <HUD items={[{ label: 'Rodada', value: `${i + 1}/${rounds.length}` }, { label: 'Pontos', value: score, tone: 'gold' }, { label: 'Respostas válidas', value: r.answers.length }]} />
+      <HUD items={[{ label: 'Rodada', value: `${i + 1}/${rounds.length}` }, { label: 'Pontos', value: score, tone: 'gold' }]} />
       <div className="card p-6 text-center">
         <p className="text-sm font-bold text-mute">Diga um jogador que…</p>
         <p className="h-display mt-2 text-4xl sm:text-5xl">

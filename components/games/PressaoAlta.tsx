@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import type { GameProps } from './types';
-import { allCriteria } from '@/lib/criteria';
+import { easyCriteria } from '@/lib/criteria';
 import { shuffle } from '@/lib/rng';
 import type { Player } from '@/lib/types';
 import PlayerSearch from '../PlayerSearch';
@@ -12,7 +12,7 @@ const TIME = 90;
 const GOAL = 10;
 
 export default function PressaoAlta({ db, rng, onFinish }: GameProps) {
-  const cats = useMemo(() => shuffle(allCriteria(db, 15).filter((c) => c.type !== 'posicao'), rng).slice(0, 60), [db, rng]);
+  const cats = useMemo(() => shuffle(easyCriteria(db).filter((c) => c.type !== 'posicao'), rng).slice(0, 60), [db, rng]);
   const [i, setI] = useState(0);
   const [hits, setHits] = useState(0);
   const [used, setUsed] = useState<Set<string>>(new Set());

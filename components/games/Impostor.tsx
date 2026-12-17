@@ -9,7 +9,7 @@ import { TimerBar, useCountdown } from '../kit';
 type Phase = 'setup' | 'reveal' | 'talk' | 'vote' | 'end';
 
 export default function Impostor({ db, rng, onFinish }: GameProps) {
-  const secret = useMemo(() => pick(db.famous.slice(0, 250), rng), [db, rng]);
+  const secret = useMemo(() => pick(db.famous.slice(0, 150), rng), [db, rng]);
   const [n, setN] = useState(4);
   const [imp, setImp] = useState(0);
   const [phase, setPhase] = useState<Phase>('setup');

@@ -46,7 +46,7 @@ function graph(db: DB, pool: Player[]) {
 
 export default function Corrente({ db, rng, onFinish }: GameProps) {
   const { start, target, best } = useState(() => {
-    const pool = db.famous.slice(0, 900);
+    const pool = db.famous.slice(0, 400);
     const adj = graph(db, pool);
     for (let t = 0; t < 200; t++) {
       const a = pick(pool.slice(0, 300), rng);

@@ -37,7 +37,7 @@ export function QueSelecao({ db, rng, onFinish }: GameProps) {
     const out: MCQ[] = [];
     const used = new Set<string>();
     for (let k = 0; out.length < 12 && k < 400; k++) {
-      const p = pick(db.famous.slice(0, 1000).filter((x) => x.photo), rng);
+      const p = pick(db.famous.slice(0, 300).filter((x) => x.photo), rng);
       if (!p || used.has(p.id)) continue;
       const q = GENERATORS.selecao(db, rng, p);
       if (q) {
@@ -57,7 +57,7 @@ export function Mercado({ db, rng, onFinish }: GameProps) {
 
 export function QuemENaFoto({ db, rng, onFinish }: GameProps) {
   const qs = useMemo(() => {
-    const pool = db.famous.slice(0, 600).filter((p) => p.photo);
+    const pool = db.famous.slice(0, 300).filter((p) => p.photo);
     return sample(pool, 10, rng).map((p): MCQ => {
       const others = shuffle(pool.filter((x) => x.id !== p.id && x.pos === p.pos), rng).slice(0, 3).map((x) => x.name);
       return { id: p.id, q: 'Quem é este jogador?', options: shuffle([p.name, ...others], rng), answer: p.name, photo: p.id, level: 2, explain: `${p.name} · ${p.nationality} · ${p.club ?? ''}` };

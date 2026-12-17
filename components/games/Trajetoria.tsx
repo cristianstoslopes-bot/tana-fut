@@ -3,7 +3,6 @@
 import { useMemo, useState } from 'react';
 import type { GameProps } from './types';
 import { sample } from '@/lib/rng';
-import { POS_LABEL } from '@/lib/data';
 import type { Player } from '@/lib/types';
 import PlayerSearch from '../PlayerSearch';
 import PlayerPhoto from '../PlayerPhoto';
@@ -12,7 +11,7 @@ import { Feedback, HUD } from '../kit';
 const N = 5;
 
 export default function Trajetoria({ db, rng, onFinish }: GameProps) {
-  const targets = useMemo(() => sample(db.famous.slice(0, 600).filter((p) => p.clubs.length >= 3 && new Set(p.clubs.map((c) => c.clubId)).size >= 3), N, rng), [db, rng]);
+  const targets = useMemo(() => sample(db.famous.slice(0, 250).filter((p) => p.clubs.length >= 3 && new Set(p.clubs.map((c) => c.clubId)).size >= 3), N, rng), [db, rng]);
   const [i, setI] = useState(0);
   const [miss, setMiss] = useState<string[]>([]);
   const [done, setDone] = useState<null | { ok: boolean; pts: number }>(null);
@@ -21,7 +20,6 @@ export default function Trajetoria({ db, rng, onFinish }: GameProps) {
   const [log, setLog] = useState<string[]>([]);
   const [warn, setWarn] = useState('');
   const t = targets[i];
-  const hints = [`Posição: ${POS_LABEL[t.pos]}`, `Seleção: ${t.nationality}`, `Nascimento: ${t.birth?.slice(0, 4) ?? '—'}`, `Iniciais: ${t.name.split(' ').map((w) => w[0]).join('.')}.`];
 
   const guess = (p: Player | null, raw: string) => {
     if (done) return;
@@ -65,7 +63,6 @@ export default function Trajetoria({ db, rng, onFinish }: GameProps) {
       </ol>
       {miss.length > 0 && (
         <div className="flex flex-wrap gap-2">
-          {hints.slice(0, miss.length).map((h) => <span key={h} className="chip border-gold text-gold">{h}</span>)}
           {miss.map((m) => <span key={m} className="chip text-red-300 line-through">{m}</span>)}
         </div>
       )}

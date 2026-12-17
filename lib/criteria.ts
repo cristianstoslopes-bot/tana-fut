@@ -31,6 +31,32 @@ export function awardLabels(p: Player): string[] {
 }
 
 const cache = new WeakMap<DB, Criterion[]>();
+const knownCache = new WeakMap<DB, Player[]>();
+const easyCache = new WeakMap<DB, Criterion[]>();
+
+/** Jogadores bem conhecidos (os mais famosos do banco): base dos jogos no modo fácil. */
+export function known(db: DB, n = 400): Player[] {
+  let k = knownCache.get(db);
+  if (!k) {
+    k = db.famous.slice(0, 400);
+    knownCache.set(db, k);
+  }
+  return k.slice(0, n);
+}
+
+/** Condições fáceis: clubes grandes, seleções comuns, posição e década que muitos jogadores conhecidos cumprem. */
+export function easyCriteria(db: DB): Criterion[] {
+  let e = easyCache.get(db);
+  if (!e) {
+    const top = known(db);
+    e = allCriteria(db, 10).filter((c) => {
+      const k = top.filter(c.test).length;
+      return c.type === 'premio' ? c.key === 'premio:ballon' && k >= 15 : k >= 15;
+    });
+    easyCache.set(db, e);
+  }
+  return e;
+}
 
 /** Todas as condições com pelo menos `min` jogadores no banco. */
 export function allCriteria(db: DB, min = 6): Criterion[] {
@@ -76,7 +102,8 @@ export function candidates(db: DB, a: Criterion, b: Criterion, used?: Set<string
 
 /** Gera grade 3x3 válida (cada casa com pelo menos `min` respostas). */
 export function makeGrid(db: DB, rng: Rng, min = 3): { rows: Criterion[]; cols: Criterion[] } {
-  const pool = allCriteria(db, 12).filter((c) => c.type !== 'decada');
+  const pool = easyCriteria(db).filter((c) => c.type !== 'decada');
+  const top = known(db);
   for (let t = 0; t < 3000; t++) {
     const s = shuffle(pool, rng);
     const picked: Criterion[] = [];
@@ -90,7 +117,7 @@ export function makeGrid(db: DB, rng: Rng, min = 3): { rows: Criterion[]; cols: 
     let ok = true;
     for (const ty of EXCLUSIVE) if (rows.some((r) => r.type === ty) && cols.some((c) => c.type === ty)) ok = false;
     if (rows.filter((r) => r.type === 'clube').length + cols.filter((c) => c.type === 'clube').length < 2) ok = false;
-    for (const r of rows) for (const c of cols) if (ok && candidates(db, r, c).length < min) ok = false;
+    for (const r of rows) for (const c of cols) if (ok && top.filter((p) => r.test(p) && c.test(p)).length < min) ok = false;
     if (ok) return { rows, cols };
   }
   const byKey = (k: string) => pool.find((c) => c.key === k) || pool[0];

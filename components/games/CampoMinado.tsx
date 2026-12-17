@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import type { GameProps } from './types';
-import { allCriteria } from '@/lib/criteria';
+import { easyCriteria } from '@/lib/criteria';
 import { sample, shuffle } from '@/lib/rng';
 import PlayerPhoto from '../PlayerPhoto';
 import { HUD } from '../kit';
@@ -11,8 +11,8 @@ const ROUNDS = 3;
 
 export default function CampoMinado({ db, rng, onFinish }: GameProps) {
   const rounds = useMemo(() => {
-    const pool = shuffle(allCriteria(db, 14).filter((c) => c.type === 'clube' || c.type === 'selecao' || c.type === 'premio'), rng);
-    const top = db.famous.slice(0, 1200);
+    const pool = shuffle(easyCriteria(db).filter((c) => c.type === 'clube' || c.type === 'selecao' || c.type === 'premio'), rng);
+    const top = db.famous.slice(0, 400);
     const out = [];
     for (const c of pool) {
       const safe = top.filter(c.test);

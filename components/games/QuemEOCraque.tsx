@@ -76,7 +76,7 @@ function GuessRow({ db, g, s }: { db: DB; g: Player; s: Player }) {
 }
 
 export default function QuemEOCraque({ db, rng, onFinish }: GameProps) {
-  const [secret] = useState(() => pick(db.famous.filter((p) => p.active && p.photo && p.clubId).slice(0, 300), rng));
+  const [secret] = useState(() => pick(db.famous.filter((p) => p.active && p.photo && p.clubId).slice(0, 200), rng));
   const [guesses, setGuesses] = useState<Player[]>([]);
   const [msg, setMsg] = useState('');
   const [done, setDone] = useState(false);

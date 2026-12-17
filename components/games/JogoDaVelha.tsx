@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import type { GameProps } from './types';
-import { candidates, makeGrid } from '@/lib/criteria';
+import { makeGrid } from '@/lib/criteria';
 import type { Player } from '@/lib/types';
 import CriterionBadge from '../CriterionBadge';
 import PlayerSearch from '../PlayerSearch';
@@ -73,7 +73,7 @@ export default function JogoDaVelha({ db, rng, onFinish }: GameProps) {
               const k = ri * 3 + ci, x = cells[k];
               const win = w?.includes(k);
               return (
-                <button key={c.key} disabled={!!x || !!w} onClick={() => { setSel(k); setMsg(`${r.small} ${r.label} + ${c.small.toLowerCase()} ${c.label} (${candidates(db, r, c).length} respostas possíveis)`); }}
+                <button key={c.key} disabled={!!x || !!w} onClick={() => { setSel(k); setMsg(`${r.small} ${r.label} + ${c.small.toLowerCase()} ${c.label}`); }}
                   className={`flex aspect-square flex-col items-center justify-center rounded-xl border p-1 ${x ? (x.who ? 'border-gold bg-gold/15' : 'border-neon bg-neon/15') : sel === k ? 'border-gold ring-2 ring-gold' : 'border-line bg-panel hover:border-neon'} ${win ? 'scale-105' : ''}`}>
                   {x ? <><span className={`h-display text-5xl ${x.who ? 'text-gold' : 'text-neon'}`}>{x.who ? 'O' : 'X'}</span><span className="line-clamp-1 text-[10px]">{x.p.name}</span></> : <span className="text-dim">+</span>}
                 </button>

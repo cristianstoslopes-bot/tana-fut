@@ -18,7 +18,7 @@ const STATS: Stat[] = [
 
 export default function MaisOuMenos({ db, rng, onFinish }: GameProps) {
   const stat = useMemo(() => pick(STATS, rng), [rng]);
-  const pool = useMemo(() => db.famous.slice(0, 900).filter((p) => stat.get(p) !== undefined), [db, stat]);
+  const pool = useMemo(() => db.famous.slice(0, 350).filter((p) => stat.get(p) !== undefined), [db, stat]);
   const [left, setLeft] = useState<Player>(() => pick(pool, rng));
   const [right, setRight] = useState<Player>(() => pick(pool, rng));
   const [streak, setStreak] = useState(0);

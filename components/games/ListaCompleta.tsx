@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from 'react';
 import type { GameProps } from './types';
-import { allCriteria } from '@/lib/criteria';
+import { easyCriteria } from '@/lib/criteria';
 import { pick } from '@/lib/rng';
 import type { Player } from '@/lib/types';
 import PlayerSearch from '../PlayerSearch';
@@ -13,7 +13,7 @@ const TIME = 150;
 
 export default function ListaCompleta({ db, rng, onFinish }: GameProps) {
   const { c, list } = useMemo(() => {
-    const pool = allCriteria(db, 20).filter((x) => x.type === 'clube' || x.type === 'selecao');
+    const pool = easyCriteria(db).filter((x) => x.type === 'clube' || x.type === 'selecao');
     const c = pick(pool, rng);
     return { c, list: db.famous.filter(c.test).slice(0, 10) };
   }, [db, rng]);

@@ -23,7 +23,7 @@ export default function OrdemCerta({ db, rng, onFinish }: GameProps) {
         const k = pick(KINDS, rng);
         let ps: Player[] = [];
         for (let t = 0; t < 50; t++) {
-          ps = sample(db.famous.slice(0, 700).filter((p) => k.get(p) !== undefined), 5, rng);
+          ps = sample(db.famous.slice(0, 300).filter((p) => k.get(p) !== undefined), 5, rng);
           if (new Set(ps.map(k.get)).size === 5) break;
         }
         return { k, ps };

@@ -4,7 +4,6 @@ import { useEffect, useMemo, useState } from 'react';
 import type { GameProps } from './types';
 import { lettersOnly } from '@/lib/text';
 import { pick } from '@/lib/rng';
-import { POS_LABEL } from '@/lib/data';
 
 const MAX = 6;
 type Mark = 'g' | 'y' | 'x';
@@ -29,7 +28,7 @@ const KB = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'];
 
 export default function Craquele({ db, rng, onFinish }: GameProps) {
   const target = useMemo(() => {
-    const pool = db.famous.slice(0, 500).filter((p) => {
+    const pool = db.famous.slice(0, 250).filter((p) => {
       const last = lettersOnly(p.name.split(' ').pop() || '');
       return last.length >= 4 && last.length <= 8;
     });
@@ -106,12 +105,6 @@ export default function Craquele({ db, rng, onFinish }: GameProps) {
   return (
     <div className="mx-auto max-w-md space-y-4">
       <p className="text-center text-mute">Sobrenome de um jogador · {L} letras</p>
-      {rows.length >= 3 && !over && (
-        <p className="card px-4 py-2 text-center text-sm">
-          Pista: {POS_LABEL[target.p.pos]} · {target.p.nationality}
-          {rows.length >= 5 && target.p.club ? ` · ${target.p.club}` : ''}
-        </p>
-      )}
       <div className="grid gap-1.5" aria-live="polite">
         {Array.from({ length: MAX }, (_, r) => {
           const word = rows[r] ?? (r === rows.length ? cur : '');

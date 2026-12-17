@@ -33,8 +33,7 @@ export default function Grade({ db, rng, onFinish }: GameProps) {
     const lines = c.map((x, i) => {
       const r = g.rows[Math.floor(i / 3)], col = g.cols[i % 3];
       if (x) return `${r.label} × ${col.label}: ${x.name} (+${p[i]})`;
-      const ex = candidates(db, r, col).sort((a, b) => b.fame - a.fame).slice(0, 3).map((y) => y.name).join(', ');
-      return `${r.label} × ${col.label}: vazio (dava: ${ex})`;
+      return `${r.label} × ${col.label}: vazio`;
     });
     setMsg(why);
     setTimeout(

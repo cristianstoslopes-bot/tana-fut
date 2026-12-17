@@ -108,8 +108,6 @@ export default function Bingo({ db, rng, onFinish }: GameProps) {
           <p className="text-xs font-bold text-mute">Jogador sorteado</p>
           <PlayerPhoto p={cur} size={120} />
           <b className="text-lg leading-tight">{cur.name}</b>
-          <p className="text-xs text-mute">{cur.pos} · {cur.nationality} · {cur.birth?.slice(0, 4)}</p>
-          <Career p={cur} />
           <button className="btn-ghost mt-1 w-full" onClick={skip}>Pular jogador</button>
         </div>
         <p className="min-h-10 text-sm text-mute" aria-live="polite">{msg}</p>
@@ -118,32 +116,3 @@ export default function Bingo({ db, rng, onFinish }: GameProps) {
   );
 }
 
-/** Carreira completa (todos os clubes, em ordem), para conferir as casas "Jogou no…". */
-function Career({ p }: { p: Player }) {
-  const yy = (n?: number) => (n ? String(n).slice(-2) : '');
-  const stints = p.clubs.filter((c, i) => i === 0 || c.clubId !== p.clubs[i - 1].clubId);
-  return (
-    <div className="w-full text-left">
-      <p className="text-[11px] font-bold uppercase text-mute">Clubes ({new Set(p.clubs.map((c) => c.clubId)).size})</p>
-      <ol className="mt-1 flex max-h-40 flex-wrap gap-1 overflow-y-auto">
-        {stints.map((c, i) => (
-          <li key={i} className="rounded bg-panel2 px-1.5 py-0.5 text-[11px] leading-tight">
-            <b>{c.club}</b>
-            {c.from ? <span className="text-mute"> {yy(c.from)}{c.to && c.to !== c.from ? `–${yy(c.to)}` : c.to ? '' : '–'}</span> : null}
-          </li>
-        ))}
-      </ol>
-      {p.national?.team && (
-        <p className="mt-1 text-[11px] text-mute">
-          Seleção: <b className="text-ink">{p.nationality}</b>
-          {p.national.apps ? ` · ${p.national.apps} jogos` : ''}
-        </p>
-      )}
-      {p.awards.length > 0 && (
-        <p className="mt-1 text-[11px] text-mute">
-          Prêmios: <span className="text-ink">{p.awards.join(' · ')}</span>
-        </p>
-      )}
-    </div>
-  );
-}

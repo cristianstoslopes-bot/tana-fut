@@ -27,7 +27,7 @@ function clues(p: Player): [string, string][] {
 }
 
 export default function QuemSouEu({ db, rng, onFinish }: GameProps) {
-  const targets = useMemo(() => sample(db.famous.slice(0, 500), N, rng), [db, rng]);
+  const targets = useMemo(() => sample(db.famous.slice(0, 250), N, rng), [db, rng]);
   const [i, setI] = useState(0);
   const [open, setOpen] = useState(1);
   const [wrong, setWrong] = useState<string[]>([]);

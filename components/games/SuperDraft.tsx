@@ -32,7 +32,7 @@ function chemistry(team: Player[]) {
 
 export default function SuperDraft({ db, rng, onFinish }: GameProps) {
   const options = useMemo(() => {
-    const pool = db.famous.slice(0, 1400);
+    const pool = db.famous.slice(0, 600);
     const used = new Set<string>();
     return SLOTS.map((s) => {
       const opts = sample(pool.filter((p) => p.pos === s.pos && !used.has(p.id)), 3, rng);

@@ -28,10 +28,11 @@ function mk(q: string, correct: string, wrong: string[], rng: Rng, extra: Partia
 
 function poolFor(db: DB, level?: 1 | 2 | 3) {
   const f = db.famous;
-  if (level === 1) return f.slice(0, 250);
-  if (level === 2) return f.slice(100, 700);
-  if (level === 3) return f.slice(400);
-  return f.slice(0, 900);
+  // Modo fácil: só jogadores conhecidos.
+  if (level === 1) return f.slice(0, 150);
+  if (level === 2) return f.slice(0, 300);
+  if (level === 3) return f.slice(100, 450);
+  return f.slice(0, 300);
 }
 
 type Gen = (db: DB, rng: Rng, p: Player) => MCQ | null;
@@ -65,23 +66,23 @@ export const GENERATORS: Record<string, Gen> = {
   nascimento: (_db, rng, p) => {
     if (!p.birth) return null;
     const y = Number(p.birth.slice(0, 4));
-    return mk(`Em que ano nasceu ${p.name}?`, String(y), [y - 3, y - 2, y - 1, y + 1, y + 2, y + 3].map(String), rng, { photo: p.id, explain: `${p.name} nasceu em ${y}.` });
+    return mk(`Em que ano nasceu ${p.name}?`, String(y), [y - 12, y - 8, y - 5, y + 5, y + 8, y + 12].map(String), rng, { photo: p.id, explain: `${p.name} nasceu em ${y}.` });
   },
   jaJogou: (db, rng, p) => {
     const s = pick(p.clubs, rng);
-    const others = db.famous.slice(0, 900).filter((x) => !x.clubs.some((c) => c.clubId === s.clubId));
+    const others = db.famous.slice(0, 300).filter((x) => !x.clubs.some((c) => c.clubId === s.clubId));
     return mk(`Qual destes jogadores já defendeu o ${s.club}?`, p.name, sample(others, 8, rng).map((x) => x.name), rng, { explain: `${p.name} jogou no ${s.club}${s.from ? ' a partir de ' + s.from : ''}.` });
   },
   maisAlto: (db, rng, p) => {
     if (!p.height) return null;
-    const others = sample(db.famous.slice(0, 900).filter((x) => x.height && Math.abs(x.height - p.height!) >= 4 && x.height < p.height!), 3, rng);
+    const others = sample(db.famous.slice(0, 300).filter((x) => x.height && Math.abs(x.height - p.height!) >= 10 && x.height < p.height!), 3, rng);
     if (others.length < 3) return null;
     return mk('Qual destes jogadores é o mais alto?', p.name, others.map((x) => x.name), rng, { explain: `${p.name} tem ${p.height} cm; ${others.map((o) => `${o.name} ${o.height} cm`).join(', ')}.` });
   },
   premio: (db, rng, p) => {
     const g = AWARD_GROUPS.find((a) => hasAward(p, a.id) && (a.id === 'ballon' || a.id === 'fifabest' || a.id === 'golden-boy' || a.id === 'bota'));
     if (!g) return null;
-    const others = db.famous.slice(0, 600).filter((x) => !hasAward(x, g.id) && x.pos === p.pos);
+    const others = db.famous.slice(0, 300).filter((x) => !hasAward(x, g.id) && x.pos === p.pos);
     return mk(`Qual destes jogadores ganhou o prêmio ${g.label}?`, p.name, sample(others, 6, rng).map((x) => x.name), rng, { explain: `${p.name} está entre os vencedores do ${g.label}.` });
   },
   transferenciaPara: (db, rng, p) => {
