@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { gameBySlug } from '@/lib/games';
 import { useDB } from '@/lib/data';
 import { makeRng } from '@/lib/rng';
@@ -30,6 +30,16 @@ export default function GameRunner({ slug, daily: dailyRequested, challenge }: {
   const rng = useMemo(() => makeRng(seed || 'x'), [seed]);
   const already = mounted && daily ? dailyResult(profile, slug, day) : undefined;
   const Game = GAME_COMPONENTS[slug];
+
+  // convite do Jogo da Velha online (/jogos/grade?sala=CODIGO): entra direto, sem a tela de regras
+  useEffect(() => {
+    if (slug !== 'grade' || !new URLSearchParams(location.search).get('sala')) return;
+    const id = setTimeout(() => {
+      setSeed(`gra${Date.now().toString(36)}`);
+      setPhase('play');
+    }, 0);
+    return () => clearTimeout(id);
+  }, [slug]);
 
   if (error) return <p className="card mt-8 p-6 text-red-300">Não foi possível carregar os dados: {error}</p>;
   if (!db || !Game) return <Loading />;

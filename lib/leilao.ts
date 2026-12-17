@@ -13,7 +13,7 @@ export const BID_FLOOR = 3_000; // todo lance garante pelo menos 3 s no relógio
 export const PLACE_TIME = 15_000; // tempo para escalar o jogador arrematado
 export const LINEUP_TIME = 45_000; // fase de escalação
 export const COUNTDOWN = 5_000; // contagem antes do leilão
-export const MIN_MS = 600; // 1 minuto de jogo = 0,6 s (partida de ~54 s)
+export const MIN_MS = 900; // 1 minuto de jogo = 0,9 s (partida de ~81 s, dá para assistir no campo)
 export const BREAK_MS = 8_000; // intervalo entre rodadas
 export const IDLE_BOT_MS = 180_000; // 3 min parado no leilão: bot assume
 

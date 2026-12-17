@@ -59,6 +59,7 @@ import PlayerPhoto from '../PlayerPhoto';
 import { Crest } from '../ClubsLibrary';
 import { Loading } from '../kit';
 import ComoJogar from './ComoJogar';
+import LiveMatch from './LiveMatch';
 
 function tabId() {
   try {
@@ -1245,6 +1246,10 @@ function Championship({ db, s, me, t, send }: { db: DB; s: LState; me: string; t
   const c = s.champ!;
   const mine = s.managers[me];
   const wait = Math.max(0, Math.ceil((c.nextAt - t) / 1000));
+  // qual jogo da rodada assistir no campo (padrão: o seu)
+  const [watch, setWatch] = useState<number | null>(null);
+  const myIdx = c.live ? c.live.matches.findIndex((m) => m.a === me || m.b === me) : -1;
+  const wi = c.live ? Math.min(c.live.matches.length - 1, watch ?? (myIdx >= 0 ? myIdx : 0)) : 0;
   return (
     <div className="grid gap-4 lg:grid-cols-[1fr_360px]">
       <section className="space-y-3">
@@ -1274,8 +1279,23 @@ function Championship({ db, s, me, t, send }: { db: DB; s: LState; me: string; t
             <div className="h-1.5 overflow-hidden rounded bg-panel2">
               <div className="h-full bg-bad" style={{ width: `${(c.minute / 90) * 100}%` }} />
             </div>
+            {c.live.matches[wi] && (
+              <LiveMatch key={`${c.live.startedAt}-${wi}`} db={db} s={s} m={c.live.matches[wi]} index={wi} minute={c.minute} startedAt={c.live.startedAt} hostNow={t} />
+            )}
+            {c.live.matches.length > 1 && <p className="text-xs text-mute">Toque num jogo para assistir no campo. O campo mostra os lances com um minuto de atraso.</p>}
             {c.live.matches.map((m, i) => (
-              <MatchRow key={i} db={db} s={s} m={m} minute={c.minute} me={me} over={false} />
+              <div
+                key={i}
+                role="button"
+                tabIndex={0}
+                className={`block w-full cursor-pointer text-left ${i === wi ? 'rounded-xl ring-2 ring-gold' : ''}`}
+                onClick={() => setWatch(i)}
+                onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), setWatch(i))}
+                aria-pressed={i === wi}
+                aria-label={`Assistir ${s.managers[m.a]?.nick} contra ${s.managers[m.b]?.nick}`}
+              >
+                <MatchRow db={db} s={s} m={m} minute={c.minute} me={me} over={false} />
+              </div>
             ))}
           </div>
         ) : (

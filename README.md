@@ -18,7 +18,7 @@ Não é preciso configurar nada para jogar. Sem Supabase, o progresso fica no na
 
 | Área | Situação |
 |---|---|
-| 26 jogos solo/em grupo (Quem é o Craque?, Campo Minado, Lista Completa, Pressão Alta, Temperatura, Corrente, Jogo da Velha da Bola, Impostor, Raridade, Craquele, Escalação Perdida, Trajetória, Bingo da Bola, Conexões, Quiz do Jogador, Quem Sou Eu?, Quem é na Foto?, Clube Misterioso, Grade Tática, Mais ou Menos, Trivia TANA, Que Seleção?, Mercado da Bola, Ordem Certa, Super Draft, Conhecimento Geral) | Funcionando, com modo treino e (nos diários) Desafio do Dia igual para todos; botão “Desafiar amigo” gera link com a mesma partida |
+| 25 jogos solo/em grupo (Quem é o Craque?, Campo Minado, Lista Completa, Pressão Alta, Temperatura, Corrente, Impostor, Raridade, Craquele, Escalação Perdida, Trajetória, Bingo da Bola, Conexões, Quiz do Jogador, Quem Sou Eu?, Quem é na Foto?, Clube Misterioso, Jogo da Velha (Box2Box, contra o computador, passe e jogue e online), Mais ou Menos, Trivia TANA, Que Seleção?, Mercado da Bola, Ordem Certa, Super Draft, Conhecimento Geral) | Funcionando, com modo treino e (nos diários) Desafio do Dia igual para todos; botão “Desafiar amigo” gera link com a mesma partida |
 | Multiplayer: Quiz em Grupo (até 8), Duelo X1, Draft em Grupo (2–6) | Sala com código, link de convite, timer, placar ao vivo, revanche, histórico. Online entre aparelhos **só com Supabase**; sem ele, entre abas do mesmo navegador |
 | Perfil visitante | Apelido, XP/níveis, 14 medalhas, recordes, histórico, sequência diária, exportar/importar |
 | Ranking | Pessoal por dia/semana/mês/geral (local). Global **só com Supabase** |

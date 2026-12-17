@@ -12,6 +12,7 @@ import { displayName, saveMatch, useMounted, useProfile } from '@/lib/profile';
 import type { Player, Pos } from '@/lib/types';
 import PlayerPhoto from '../PlayerPhoto';
 import { Loading } from '../kit';
+import DraftCup from './DraftCup';
 
 /* ---------------- Estado da sala (o anfitrião é a fonte da verdade) ---------------- */
 type Mode = 'mp-quiz' | 'mp-duelo' | 'mp-draft';
@@ -443,6 +444,9 @@ function RoomInner({ code, db }: { code: string; db: DB }) {
                     );
                   })}
                 </div>
+              )}
+              {state.mode === 'mp-draft' && state.order.length >= 2 && (
+                <DraftCup db={db} seed={`${code}:${state.round}`} order={state.order} picks={state.picks} nicks={Object.fromEntries(state.order.map((pid) => [pid, state.players[pid]?.nick ?? 'Técnico']))} />
               )}
               {host ? (
                 <div className="flex flex-wrap justify-center gap-2">

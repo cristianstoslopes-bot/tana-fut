@@ -31,7 +31,20 @@ export function connectRoom(code: string, onMsg: (m: Msg) => void, onReady?: () 
   const bc = new BroadcastChannel(`tanafut-room-${code}`);
   bc.onmessage = (e) => onMsg(e.data as Msg);
   setTimeout(() => onReady?.(), 0);
-  return { kind: 'local', send: (m) => bc.postMessage(m), close: () => bc.close() };
+  let closed = false;
+  return {
+    kind: 'local',
+    send: (m) => {
+      if (closed) return;
+      try {
+        bc.postMessage(m);
+      } catch {}
+    },
+    close: () => {
+      closed = true;
+      bc.close();
+    },
+  };
 }
 
 const ALPHA = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';

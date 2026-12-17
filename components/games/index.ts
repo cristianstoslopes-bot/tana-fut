@@ -8,7 +8,6 @@ import Bingo from './Bingo';
 import Conexoes from './Conexoes';
 import QuemSouEu from './QuemSouEu';
 import ClubeMisterioso from './ClubeMisterioso';
-import Grade from './Grade';
 import MaisOuMenos from './MaisOuMenos';
 import OrdemCerta from './OrdemCerta';
 import SuperDraft from './SuperDraft';
@@ -34,7 +33,7 @@ export const GAME_COMPONENTS: Record<string, ComponentType<GameProps>> = {
   'quem-sou-eu': QuemSouEu,
   'quem-e-na-foto': QuemENaFoto,
   'clube-misterioso': ClubeMisterioso,
-  grade: Grade,
+  grade: JogoDaVelha,
   'mais-ou-menos': MaisOuMenos,
   trivia: Trivia,
   'que-selecao': QueSelecao,
@@ -48,6 +47,5 @@ export const GAME_COMPONENTS: Record<string, ComponentType<GameProps>> = {
   'pressao-alta': PressaoAlta,
   temperatura: Temperatura,
   corrente: Corrente,
-  'jogo-da-velha': JogoDaVelha,
   impostor: Impostor,
 };

@@ -7,6 +7,7 @@ import { pick, shuffle } from '@/lib/rng';
 import type { Player } from '@/lib/types';
 import PlayerPhoto from '../PlayerPhoto';
 import { HUD } from '../kit';
+import { CriterionIcon, criterionText } from '../CriterionBadge';
 
 const MAX_DRAWS = 40;
 
@@ -65,14 +66,14 @@ export default function Bingo({ db, rng, onFinish }: GameProps) {
       const f = [...filled];
       f[i] = cur;
       setFilled(f);
-      setMsg(`${cur.name} encaixou em "${cells[i].small} ${cells[i].label}".`);
+      setMsg(`${cur.name} encaixou em "${criterionText(cells[i])}".`);
       advance(f, u, lives);
     } else {
       const l = lives - 1;
       setLives(l);
       setBad(i);
       setTimeout(() => setBad(null), 400);
-      setMsg(`${cur.name} não cumpre "${cells[i].small} ${cells[i].label}". −1 vida.`);
+      setMsg(`${cur.name} não cumpre "${criterionText(cells[i])}". −1 vida.`);
       advance(filled, u, l);
     }
   };
@@ -95,8 +96,8 @@ export default function Bingo({ db, rng, onFinish }: GameProps) {
               </>
             ) : (
               <>
-                <span className="text-[10px] font-semibold text-mute sm:text-xs">{c.small}</span>
-                <b className="text-xs leading-tight sm:text-sm">{c.label}</b>
+                <CriterionIcon c={c} size={44} />
+                <b className="line-clamp-2 text-[10px] uppercase leading-tight sm:text-xs">{criterionText(c)}</b>
               </>
             )}
           </button>

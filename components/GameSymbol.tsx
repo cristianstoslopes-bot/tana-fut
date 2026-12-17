@@ -1,6 +1,6 @@
 import {
   ArrowLeftRight, ArrowUpDown, BookOpen, Bomb, Brain, Camera, CircleHelp, ClipboardList, DoorOpen, Flag, Gavel, Gem, Grid3x3,
-  Hash, LayoutGrid, Link, ListChecks, ListOrdered, Route, Search, Shield, Shirt, SpellCheck, Swords, Thermometer, Ticket, Timer,
+  LayoutGrid, Link, ListChecks, ListOrdered, Route, Search, Shield, Shirt, SpellCheck, Swords, Thermometer, Ticket, Timer,
   Trophy, UserSearch, Users, VenetianMask, Zap, type LucideIcon,
 } from 'lucide-react';
 
@@ -16,7 +16,7 @@ const ICONS: Record<string, LucideIcon> = {
   'quem-sou-eu': UserSearch,
   'quem-e-na-foto': Camera,
   'clube-misterioso': Shield,
-  grade: Hash,
+  grade: Grid3x3,
   'mais-ou-menos': ArrowUpDown,
   trivia: BookOpen,
   'que-selecao': Flag,
@@ -30,7 +30,6 @@ const ICONS: Record<string, LucideIcon> = {
   'pressao-alta': Timer,
   temperatura: Thermometer,
   corrente: Link,
-  'jogo-da-velha': Grid3x3,
   impostor: VenetianMask,
   'mp-quiz': Zap,
   'mp-duelo': Swords,

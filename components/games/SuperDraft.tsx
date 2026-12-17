@@ -7,6 +7,8 @@ import { tanaIndex, POS_LABEL } from '@/lib/data';
 import type { Player, Pos } from '@/lib/types';
 import PlayerPhoto from '../PlayerPhoto';
 import { HUD } from '../kit';
+import MatchViewer from '../match/MatchViewer';
+import { decideGoals, kitColors, layoutRows, type MGoal, type MTeam } from '@/lib/match';
 
 // 4-3-3: linhas de baixo para cima
 const SLOTS: { pos: Pos; row: number }[] = [
@@ -40,9 +42,22 @@ export default function SuperDraft({ db, rng, onFinish }: GameProps) {
       return opts;
     });
   }, [db, rng]);
-  const rival = useMemo(() => ({ name: RIVALS[Math.floor(rng() * RIVALS.length)], rating: 78 + Math.floor(rng() * 10) }), [rng]);
+  const rival = useMemo(() => {
+    const rating = 78 + Math.floor(rng() * 10);
+    // elenco do rival: os jogadores com Índice TANA mais perto da força dele, um por vaga do 4-3-3
+    const used = new Set(options.flat().map((p) => p.id));
+    const near = db.famous.slice(0, 1500).filter((p) => !used.has(p.id) && Math.abs(tanaIndex(p) - rating) <= 3);
+    const squad = SLOTS.map((sl) => {
+      const c = near.filter((p) => p.pos === sl.pos && !used.has(p.id));
+      const p = c.length ? c[Math.floor(rng() * c.length)] : db.famous.find((x) => x.pos === sl.pos && !used.has(x.id))!;
+      used.add(p.id);
+      return p;
+    });
+    return { name: RIVALS[Math.floor(rng() * RIVALS.length)], rating, squad, seed: `sd${Math.floor(rng() * 1e9)}` };
+  }, [db, rng, options]);
   const [team, setTeam] = useState<Player[]>([]);
-  const [match, setMatch] = useState<null | { gf: number; ga: number; ovr: number; chem: number }>(null);
+  const [match, setMatch] = useState<null | { gf: number; ga: number; ovr: number; chem: number; teams: [MTeam, MTeam]; goals: MGoal[] }>(null);
+  const [watched, setWatched] = useState(false);
   const step = team.length;
 
   const choose = (p: Player) => {
@@ -52,14 +67,17 @@ export default function SuperDraft({ db, rng, onFinish }: GameProps) {
       const avg = t.reduce((a, x) => a + tanaIndex(x), 0) / t.length;
       const chem = chemistry(t);
       const ovr = Math.round(avg + chem / 6);
-      // Simulação por chances: cada time tem 10 ataques, probabilidade proporcional à força.
-      const diff = ovr - rival.rating;
-      let gf = 0, ga = 0;
-      for (let k = 0; k < 10; k++) {
-        if (rng() < 0.17 + diff * 0.012) gf++;
-        if (rng() < 0.17 - diff * 0.012) ga++;
-      }
-      setMatch({ gf, ga, ovr, chem });
+      // Partida simulada lance a lance no campo (mesmo motor do leilão)
+      const rows = (ps: Player[]) => [0, 1, 2, 3].map((r) => SLOTS.map((sl, i) => ({ sl, i })).filter((x) => x.sl.row === r).map((x) => ({ id: ps[x.i].id, name: ps[x.i].name, role: x.sl.pos, num: ps[x.i].number })));
+      const [ca, cb] = kitColors(['#22E57A', '#04140b'], ['#F5C542', '#1a1300']);
+      const teams: [MTeam, MTeam] = [
+        { name: 'Seu time', color: ca[0], color2: ca[1], players: layoutRows(rows(t)) },
+        { name: rival.name, color: cb[0], color2: cb[1], players: layoutRows(rows(rival.squad)) },
+      ];
+      const goals = decideGoals(rival.seed, teams, [{ atk: ovr, def: ovr }, { atk: rival.rating, def: rival.rating }]);
+      const gf = goals.filter((g) => g.team === 0).length,
+        ga = goals.length - gf;
+      setMatch({ gf, ga, ovr, chem, teams, goals });
     }
   };
 
@@ -112,11 +130,19 @@ export default function SuperDraft({ db, rng, onFinish }: GameProps) {
       )}
 
       {match && (
-        <div className="card anim-rise space-y-3 p-5 text-center">
-          <p className="text-sm text-mute">Partida simulada</p>
-          <p className="h-display text-5xl">Seu time <span className="text-neon">{match.gf}</span> × <span className="text-bad">{match.ga}</span> {rival.name}</p>
-          <p className="text-sm">Força {match.ovr} (com química {match.chem}) vs {rival.rating}</p>
-          <button className="btn-neon w-full" onClick={finish}>Ver resultado</button>
+        <div className="card anim-rise space-y-3 p-3 sm:p-5">
+          <p className="text-center text-sm text-mute">
+            Partida simulada · Força {match.ovr} (com química {match.chem}) vs {rival.rating}
+          </p>
+          <MatchViewer seed={rival.seed} teams={match.teams} goals={match.goals} strength={[{ atk: match.ovr, def: match.ovr }, { atk: rival.rating, def: rival.rating }]} onEnd={() => setWatched(true)} />
+          {watched && (
+            <p className="h-display text-center text-3xl">
+              Seu time <span className="text-neon">{match.gf}</span> × <span className="text-bad">{match.ga}</span> {rival.name}
+            </p>
+          )}
+          <button className="btn-neon w-full" onClick={finish}>
+            {watched ? 'Ver resultado' : 'Ver resultado sem assistir'}
+          </button>
         </div>
       )}
     </div>

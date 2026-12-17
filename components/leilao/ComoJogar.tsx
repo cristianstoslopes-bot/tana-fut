@@ -42,7 +42,8 @@ const STEPS: [string, string, string[]][] = [
     '5',
     'Campeonato',
     [
-      'Pontos corridos, mata-mata ou os dois. Todos os jogos da rodada acontecem ao mesmo tempo, minuto a minuto.',
+      'Pontos corridos, mata-mata ou os dois. Todos os jogos da rodada acontecem ao mesmo tempo, minuto a minuto (cada jogo dura cerca de 1 min e 20 s).',
+      'Assista ao seu jogo no campo: os jogadores dos dois times aparecem com a bola, os lances e a narração. Toque em outro jogo da rodada para assistir a ele.',
       'Mude a postura (Atacar, Equilibrado, Defender, Pressão total), o estilo e a formação durante o jogo.',
       'Empate vale 1 ponto na liga. No mata-mata, empate vai para os pênaltis (3 ou 5 cobranças e depois alternadas).',
     ],
